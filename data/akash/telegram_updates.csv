@@ -26,3 +26,4 @@ id,call_id,posted_at,action,detail,price,trigger,verdict,note,added_by
 19382,19372,2026-11-24T13:08:00Z,claim,tp,,,,"""Complete TP hit 🤑🤑🤑🤑""",parser
 19444,19442,2026-11-26T10:02:37Z,claim,tp1,,,,"""Target 1is hit guys🤑🤑""",parser
 19445,19442,2026-11-26T10:10:50Z,claim,tp,,,,"""Complete TP done guys🤑🤑""",parser
+19505,19504,2026-11-30T07:20:29Z,claim,activated,,,,"""activated""",parser
