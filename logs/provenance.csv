@@ -26,3 +26,6 @@ date,arena,prices,data,commit,run_id,logged_at
 2026-11-27,F&O,NSE's option file (estimates only for contracts it lacks),09213052eabd,76add7a,46016107797,2026-11-27T20:46+0530
 2026-11-27,Gold and multi-asset,ETF and futures closes,a00ee1a5d15c,76add7a,46016107797,2026-11-27T20:46+0530
 2026-11-27,Nifty 50,index closes (Nifty 50 and the sector indices),4be05d0a821f,76add7a,46016107797,2026-11-27T20:46+0530
+2026-11-30,F&O,NSE's option file (estimates only for contracts it lacks),2e4bf4d75150,59a777b,46445617179,2026-11-30T21:24+0530
+2026-11-30,Gold and multi-asset,ETF and futures closes,fbafb1b1ce19,59a777b,46445617179,2026-11-30T21:24+0530
+2026-11-30,Nifty 50,index closes (Nifty 50 and the sector indices),86e4ed21942c,59a777b,46445617179,2026-11-30T21:24+0530
