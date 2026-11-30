@@ -29,3 +29,5 @@ id,call_id,posted_at,action,detail,price,trigger,verdict,note,added_by
 19505,19504,2026-11-30T07:20:29Z,claim,activated,,,,"""activated""",parser
 19507,19504,2026-11-30T07:39:04Z,claim,tp1,,,,"""Target 1 is hit ✅✅""",parser
 19508,19504,2026-11-30T07:39:40Z,claim,profit,,,,"""60thousand + Running 🤑🤑🤑""",parser
+19510,19504,2026-11-30T08:24:08Z,claim,tp2,,,,"""target 2 Done , 112 pips booked in GOLD 🤑🤑""",parser
+19511,19504,2026-11-30T08:24:34Z,claim,profit,,,,"""Booked 1Lakh+ profit 🤑🤑🤑""",parser
