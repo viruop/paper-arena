@@ -29,3 +29,4 @@ id,posted_at,reviewed_at,decision,call_id,note
 19416,2026-11-25T10:04:55Z,2026-11-25T17:39:49Z,update,19412,"Read by Claude: ""Will hold this trade till TP2, no partials booking only going BREAKEVEN"": stop to entry on 19412"
 19418,2026-11-25T10:12:17Z,2026-11-25T17:39:49Z,claim,19412,"Read by Claude: ""BE hit after TP 1"", about 19412"
 19419,2026-11-25T10:14:05Z,2026-11-25T17:39:49Z,other,19412,"Read by Claude: voice note (transcript): congratulates followers on the Nasdaq trade, talks about booking profits and joining the inner circle; no level or instruction"
+19462,2026-11-27T09:00:30Z,2026-11-27T17:39:29Z,other,,"Read by Claude: ""Gbpusd buy now / Stoploss 1.31192 / Target1 1.31278 / Target2 1.31324"", posted in the same second as its reply ""Target 1 done"" (19463), so it was a recap of a trade already at its first target and could not be followed; not a signal (as with 19300)"
