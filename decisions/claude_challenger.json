@@ -248,5 +248,30 @@
     "model": "Claude Opus 5.5 (challenger agent)",
     "searches": 3,
     "made_at": "2026-11-27T18:45+05:30"
+  },
+  {
+    "date": "2026-11-30",
+    "position": 1.0,
+    "summary": "Fully in, like Claude: Nifty jumped 2.12% to 26,150, its first close above 26,000 in 11 months, 4.1% above its rising 20-day average, with broad breadth and record FII buying; a possible 50bp RBI hike on 4 Dec and Gulf oil attacks are risks, but no preset trigger has fired.",
+    "challenged": {
+      "date": "2026-11-30",
+      "position": 1.0
+    },
+    "against": [
+      "Stretched into resistance: Nifty is 4.1% above its 20-day average with RSI(14) 71, up 13.4% in a month and 17.6% from the 8 Oct low, and sits 0.7% below the 2 Jan high of 26,329 after four failed tries at 26,000; sharp runs like this often pause or pull back to the 20-day.",
+      "Event risk on Friday 4 Dec: the RBI raised the repo rate to 5.50% in October, its first hike in nearly four years, and signalled more; SBI Research expects 50bp (ICRA 25bp), which could hit the banks that led today, and US jobs data come the same evening.",
+      "Oil shock risk: attacks hit Saudi Arabia's Ras Tanura (25 Nov) and Jazan (26 Nov) refineries and tankers struck mines in Hormuz; Brent was about $96.5 on 27 Nov, under 4% from my $100 trigger, and the rupee is weak at 92.29 per dollar for an oil importer."
+    ],
+    "for": [
+      "Trend intact and strengthening: Nifty closed at 26,150, its first close above 26,000 in 11 months and 0.7% below the 2026 high, and is above its 20-day (by 4.1%), 50-day and 200-day averages; my rule is to stay in until a close below the 20-day, and no preset trigger has fired.",
+      "Broad thrust with money behind it: on 27 Nov 82% of Nifty stocks were above their 50-day and 73% above their 200-day, against 27% for both a month earlier, and FIIs bought Rs 27,938 crore in five sessions in a reported record November of about Rs 1.54 lakh crore.",
+      "Macro tailwinds: July-September GDP grew 7.9% against about 7.6% expected (out after today's close), crude is heading for its first monthly fall in five months as Gulf exports recovered, the rupee rose 0.75%, India VIX fell to 16.2 and the S&P 500 rose 1.6% on Friday."
+    ],
+    "decided_by": "Trend intact and strengthening: Nifty closed at 26,150, its first close above 26,000 in 11 months and 0.7% below the 2026 high, and is above its 20-day (by 4.1%), 50-day and 200-day averages; my rule is to stay in until a close below the 20-day, and no preset trigger has fired.",
+    "go_to_cash_if": "Nifty closes below its 20-day average (25,127, rising about 140 points a session). Half first if RBI hikes 50bp, Brent tops $100, FIIs net sell 3 sessions running or breadth drops below 50%.",
+    "go_fully_in_if": "Already fully in. If cut to half, back to full when FIIs buy 3 sessions running, Brent is below $95 and over 60% of Nifty stocks are above their 50-day, with Nifty above its 20-day.",
+    "model": "Claude Opus 5.5 (challenger agent)",
+    "searches": 3,
+    "made_at": "2026-11-30T18:51+05:30"
   }
 ]
