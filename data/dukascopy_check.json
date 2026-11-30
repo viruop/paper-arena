@@ -1,7 +1,6 @@
 {
- "checked_at": "2026-11-28T00:15:13Z",
+ "checked_at": "2026-11-30T03:04:05Z",
  "hour": "2026-11-27T12:00Z",
- "ok": true,
- "minutes": 60,
- "last_bid": 3669.345
+ "ok": false,
+ "error": "Dukascopy XAUUSD 2026-11-27 12h: The read operation timed out"
 }
