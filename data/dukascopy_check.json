@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-11-30T03:04:05Z",
+ "checked_at": "2026-11-30T03:28:46Z",
  "hour": "2026-11-27T12:00Z",
  "ok": false,
- "error": "Dukascopy XAUUSD 2026-11-27 12h: The read operation timed out"
+ "error": "Dukascopy XAUUSD 2026-11-27 13h: HTTP Error 503: Service Unavailable"
 }
