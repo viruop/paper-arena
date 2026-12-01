@@ -549,3 +549,11 @@ date,agent,holding,value,since_start,trade,nifty_close
 2026-11-30,Weekly option buying (whole lots),"1 lot: Long 25,350 CE, expiry 1 Dec",103178.38,0.031784,,26150.55
 2026-11-30,Weekly short strangle,"Short 25,900 CE + Short 24,800 PE, expiry 1 Dec",94133.02,-0.058670,,26150.55
 2026-11-30,Weekly short strangle (whole lots),"1 lot: Short 25,900 CE + Short 24,800 PE, expiry 1 Dec",100644.16,0.006442,,26150.55
+2026-12-01,200-day trend,NIFTY 50,104000.78,0.040008,,25997.20
+2026-12-01,Buy & hold,NIFTY 50,114917.60,0.149176,,25997.20
+2026-12-01,Cash only,Cash,100607.84,0.006078,,25997.20
+2026-12-01,Claude,NIFTY 50,111692.65,0.116926,,25997.20
+2026-12-01,"Claude, challenged",NIFTY 50,102689.49,0.026895,,25997.20
+2026-12-01,Golden cross,Cash,100607.84,0.006078,,25997.20
+2026-12-01,Momentum rotation,NIFTY PHARMA,116518.19,0.165182,,25997.20
+2026-12-01,RSI(2) dip-buy,Cash,100607.84,0.006078,,25997.20
