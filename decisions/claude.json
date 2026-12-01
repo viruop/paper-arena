@@ -402,5 +402,22 @@
     "model": "Claude Opus 5.5 (in chat)",
     "searches": 3,
     "made_at": "2026-11-30T18:46+05:30"
+  },
+  {
+    "date": "2026-12-01",
+    "position": 1.0,
+    "summary": "Staying fully in: Nifty fell 0.98% to 25,893, giving back about half of Monday's jump, as autos slid on weak November sales and crude rose on Hormuz shipping worries ahead of Friday's RBI decision; it is still 2.5% above its 20-day average, the plan's exit.",
+    "reasons": [
+      "Nifty fell 0.98% to 25,893.25 after opening at 26,033 (Sensex -538 to 84,483), led by autos (Nifty Auto -1.96%) as Bajaj Auto, M&M and Maruti missed November sales estimates, with realty and PSU banks also lower; Nifty Bank fell 0.96% to 64,168.",
+      "Crude firmed on renewed worries about shipping through the Strait of Hormuz (Brent February about $91.7 in the afternoon, WTI January about $83.4), the rupee slipped to about 92.5 per dollar, and SBI Research expects the RBI to raise rates by up to 0.5 point on Friday.",
+      "Support remains: FIIs bought Rs 6,305 crore on 30 Nov and Rs 23,935 crore over five sessions, India VIX fell 2.4% to 15.8, smallcaps rose 0.8%, US stocks rose on Monday (S&P 500 +0.65%, Nasdaq +1.45%) and 82% of Nifty stocks were above their 50-day average on 27 Nov.",
+      "Risks this week: the RBI decision on Friday 4 Dec (a 0.5-point rise would weigh on banks and realty), US jobs data the same evening, and crude near $90 with Gulf attacks continuing; Nifty slipped back below 26,000 and the year's high of 26,329.",
+      "The trend rule is intact: Nifty is 2.5% above its 20-day average (25,250, rising) and above its 50- and 200-day averages, so the plan stays: in while Nifty closes above its 20-day average, out if it closes below."
+    ],
+    "go_to_cash_if": "Nifty closes below its 20-day average (about 25,330, rising)",
+    "go_fully_in_if": "Already fully in; stays in while Nifty holds above its 20-day average",
+    "model": "Claude Opus 5.5 (in chat)",
+    "searches": 2,
+    "made_at": "2026-12-01T20:37+05:30"
   }
 ]

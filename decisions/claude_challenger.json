@@ -273,5 +273,30 @@
     "model": "Claude Opus 5.5 (challenger agent)",
     "searches": 3,
     "made_at": "2026-11-30T18:51+05:30"
+  },
+  {
+    "date": "2026-12-01",
+    "position": 1.0,
+    "summary": "Fully in, like Claude: Nifty fell 0.98% to 25,893 but is still 2.5% above its rising 20-day average with heavy FII buying and broad breadth; Friday's RBI decision, US jobs and Gulf oil are real risks, but none of my preset cut triggers has fired.",
+    "challenged": {
+      "date": "2026-12-01",
+      "position": 1.0
+    },
+    "against": [
+      "Friday 4 Dec stacks two big events: the RBI decides at 10:00 with SBI Research flagging a hike of up to 0.5 point, which would hit banks after Nifty Bank's 16.7% gain in a month, and US payrolls follow at 19:00 after US core PCE came in at 3.3% against 3.2% expected (25 Nov).",
+      "Nifty keeps failing to hold 26,000: it opened at 26,033 today but closed at 25,893, a day after Monday's 26,150 stalled 0.7% below the 2 Jan high of 26,329; after a 16.5% run from the 8 Oct low in under two months it sits only 0.1% above its 5-day average.",
+      "Oil and the rupee are fragile: attacks hit Saudi refineries at Ras Tanura (25 Nov) and Jazan (26 Nov), tankers struck mines in Hormuz, OPEC+ gave no output plan (29 Nov), Brent was near $96.5 on 27 Nov and about $91.7 today, and the rupee slipped to about 92.5 per dollar."
+    ],
+    "for": [
+      "The trend rule holds: Nifty at 25,893 is 2.5% above its rising 20-day average (25,250), 8.8% above its 50-day (23,809) and 7.9% above its 200-day (24,003), and none of my preset cut triggers (RBI 50bp, Brent above $100, 3 days of FII selling, breadth below 50%) has fired.",
+      "Foreign buying is strong and today's fall was narrow: FIIs bought Rs 6,305 crore on 30 Nov and Rs 23,935 crore in five sessions, DIIs added Rs 4,027 crore, and on 1 Dec India VIX fell 2.4% to 15.8 and smallcaps rose 0.8% while autos led the drop on weak November sales.",
+      "Breadth backs the rally: on 27 Nov 82% of Nifty stocks were above their 50-day average and 73% above their 200-day, against 27% and 27% a month earlier, and India's GDP grew 7.9% in July-September against 7.6% expected (30 Nov)."
+    ],
+    "decided_by": "The trend rule holds: Nifty at 25,893 is 2.5% above its rising 20-day average (25,250), 8.8% above its 50-day (23,809) and 7.9% above its 200-day (24,003), and none of my preset cut triggers (RBI 50bp, Brent above $100, 3 days of FII selling, breadth below 50%) has fired.",
+    "go_to_cash_if": "Nifty closes below its 20-day average (about 25,350, rising about 120 points a session). Half first if RBI hikes 50bp, Brent tops $100, FIIs net sell 3 sessions running or breadth falls below 50%.",
+    "go_fully_in_if": "Already fully in. If cut to half, back to full when FIIs buy 3 sessions running, Brent is below $95 and over 60% of Nifty stocks are above their 50-day, with Nifty above its 20-day.",
+    "model": "Claude Opus 5.5 (challenger agent)",
+    "searches": 3,
+    "made_at": "2026-12-01T20:41+05:30"
   }
 ]
