@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-02T07:26:55Z",
+ "checked_at": "2026-12-02T08:01:46Z",
  "hour": "2026-12-01T12:00Z",
  "ok": false,
- "error": "Dukascopy XAUUSD 2026-12-01 13h: HTTP Error 503: Service Unavailable"
+ "error": "Dukascopy XAUUSD 2026-12-01 12h: HTTP Error 503: Service Unavailable"
 }
