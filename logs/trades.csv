@@ -115,3 +115,5 @@ date,agent,trade,nifty_close
 2026-12-01,Weekly short strangle,"Sold 26,550 CE at 44.9, sold 25,450 PE at 41.8 (expiry 8 Dec)",25997.20
 2026-12-01,Weekly short strangle (whole lots),"Expired with Nifty at 25,997: +Rs 3,369 on the week",25997.20
 2026-12-01,Weekly short strangle (whole lots),"Sold 26,550 CE at 44.9, sold 25,450 PE at 41.8 (1 lot, expiry 8 Dec)",25997.20
+2026-12-02,Intraday futures,"Bought at the open 25,801, stopped out at 25,672: -Rs 2,055",25670.00
+2026-12-02,Intraday short straddle,"Sold the 25,800 straddle at 413.0, bought back at 413.8: -Rs 63",25670.00
