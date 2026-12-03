@@ -419,5 +419,22 @@
     "model": "Claude Opus 5.5 (in chat)",
     "searches": 2,
     "made_at": "2026-12-01T20:37+05:30"
+  },
+  {
+    "date": "2026-12-02",
+    "position": 1.0,
+    "summary": "Staying fully in: Nifty fell 0.86% to 25,670, a second down day, as IT slid 2.2% (TCS -3.9%) and Brent rose to about $96 on Gulf tanker attacks, with the rupee near 93.1 per dollar ahead of Friday's RBI decision; it is still 1.3% above its 20-day average, the plan's exit.",
+    "reasons": [
+      "Nifty fell 0.86% to 25,670 (Sensex -852 to 83,631) after the Sensex was down more than 1,200 points around noon; IT led the fall (Nifty IT -2.24%, TCS -3.9%, HCL Tech -2.8%), with FMCG -1.45% and realty -1.0%, while autos and pharma held flat; Nifty Bank fell 0.60%.",
+      "Brent rose to about $96 after its biggest daily gain in nearly two months on tanker attacks in the Gulf and Hormuz, hitting IndiGo (-3.4%), and the rupee fell 62 paise to about 93.1 per dollar as the RBI partly withdrew a special dollar window and refiners bought dollars.",
+      "Support remains: FIIs still bought Rs 1,288 crore today and Rs 19,551 crore over five sessions, DIIs added Rs 2,268 crore, 78% of Nifty stocks are above their 50-day average, US stocks rose on Tuesday (S&P 500 +0.8%) and buyers trimmed the midday losses.",
+      "Risks: the RBI decides on Friday 4 Dec, its meeting began today and a rate rise is possible; US jobs data follow that evening, the US 10-year yield is about 5.05%, India VIX rose 2.1% to 16.1, and Nifty has fallen 1.8% from Monday's 26,150 close.",
+      "The trend rule still holds: Nifty is 1.3% above its 20-day average (25,343, rising) and above its 50- and 200-day averages, so the plan stays: in while Nifty closes above its 20-day average, out if it closes below it (about 25,420 tomorrow)."
+    ],
+    "go_to_cash_if": "Nifty closes below its 20-day average (about 25,420, rising)",
+    "go_fully_in_if": "Already fully in; stays in while Nifty holds above its 20-day average",
+    "model": "Claude Opus 5.5 (in chat)",
+    "searches": 1,
+    "made_at": "2026-12-02T19:20+05:30"
   }
 ]
