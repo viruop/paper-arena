@@ -15,3 +15,7 @@ id,call_id,posted_at,action,detail,price,trigger,verdict,note,added_by
 19415,19412,2026-11-25T10:04:03Z,claim,tp1,,,,"Read by Claude: ""TP 1 is hit""; TP1 was 25638.42 in 19414, posted after the fill and not used in the signal",claude
 19416,19412,2026-11-25T10:04:55Z,stop,,entry,,,"Read by Claude: ""Will hold this trade till TP2, no partials booking only going BREAKEVEN""",claude
 19418,19412,2026-11-25T10:12:17Z,claim,be,,,,"Read by Claude: ""BE hit after TP 1""",claude
+19566,19562,2026-12-02T11:19:13Z,claim,tp1,,,,"Read by Claude: ""TP 1 is hit guys""; TP1 was 3630.275 in 19565, posted after the fill and not used in the signal",claude
+19568,19562,2026-12-02T11:24:43Z,exit,,,,,"Read by Claude: ""TP 2 Booked"": the trade is closed (his last target, 3632.269 in 19565, was posted after the fill and is not used), so his exit ends it",claude
+19568,19562,2026-12-02T11:24:43Z,claim,tp2,,,,"""TP 2 Booked""",claude
+19569,19562,2026-12-02T11:25:07Z,claim,profit,,,,"Read by Claude: ""Booked 69thousand"", about the gold buy 19562",claude
