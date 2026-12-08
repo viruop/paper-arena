@@ -470,5 +470,22 @@
     "model": "Claude Opus 5.5 (in chat)",
     "searches": 2,
     "made_at": "2026-12-04T20:33+05:30"
+  },
+  {
+    "date": "2026-12-07",
+    "position": 1.0,
+    "summary": "Staying fully in: Nifty rose 0.87% to 25,921, closing at the day's high, as IT jumped 4.6% to a 10-month high and much of the gain came late, in the new closing auction; it is 1.5% above its 20-day average, the plan's exit, ahead of the Fed on 9 Dec and inflation data.",
+    "reasons": [
+      "Nifty rose 0.87% to 25,921.20, closing at the day's high after opening at 25,726 (Sensex +681 to 84,478), its second gain in a row; IT jumped 4.62% to a 10-month high (Tech Mahindra +5.4%, HCL Tech +5.1%, TCS +4.7%), pharma rose 1.67% and smallcaps 1.0%, while realty fell 2.1%.",
+      "Much of the gain came late: the Sensex was only about 114 points up at 2 pm and added the rest in the final hour and the new 10-minute closing auction, which began today; Nifty Bank rose just 0.23% to 64,266 as private banks slipped (Kotak Bank -1.4%).",
+      "Background: US payrolls fell by 6,000 in November against about +80,000 expected (Friday evening), India VIX eased to 14.96, and Brent rose about 0.6% to $94.6 on Middle East tensions.",
+      "Risks: the Fed decides on 9 Dec (US time), with US and India inflation on 10 and 12 Dec; FIIs sold Rs 456 crore on 4 Dec after the RBI's 0.5-point rise to 6%; RSI(2) at 83 is short-term stretched just below 26,000 resistance and the year's high of 26,329.",
+      "The trend rule holds: Nifty closed 1.5% above its 20-day average (25,530, rising) and above its 50- and 200-day averages, with 76% of Nifty stocks above their 50-day average, so the plan stays: in while Nifty closes above its 20-day average, out if it closes below it."
+    ],
+    "go_to_cash_if": "Nifty closes below its 20-day average (about 25,560, rising)",
+    "go_fully_in_if": "Already fully in; stays in while Nifty holds above its 20-day average",
+    "model": "Claude Opus 5.5 (in chat)",
+    "searches": 1,
+    "made_at": "2026-12-07T22:43+05:30"
   }
 ]
