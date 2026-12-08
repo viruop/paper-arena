@@ -70,3 +70,4 @@ akash:19504,akash,2026-11-30T06:31:09Z,XAUUSD,sell,open,,,,,0,,,,,,refused,marke
 akash:19562,akash,2026-12-02T11:14:06Z,XAUUSD,buy,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-03T04:11:55Z
 berlin-other:78231,berlin-other,2026-11-30T00:52:37Z,CRUDE,sell,open,,,,,0,,,,,,refused,market,"his crude levels are on a US exchange's price; the Indian route is MCX, and they aren't mapped onto an MCX contract yet (REAL_MONEY.md 2.1)",,,,,,2026-11-13,2026-12-03T19:26:51Z
 akash:19600,akash,2026-12-03T10:14:03Z,XAUUSD,sell,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-03T19:26:51Z
+akash:19659,akash,2026-12-07T10:06:08Z,XAUUSD,buy,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-08T02:10:35Z
