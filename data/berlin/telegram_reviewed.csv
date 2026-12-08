@@ -502,3 +502,5 @@ id,posted_at,reviewed_at,decision,call_id,note
 78272,2026-12-04T05:00:42Z,2026-12-04T17:38:00Z,other,,"voice note (transcript): repeats that he'll give up Indian-market views if the market closes higher; no position"
 78273,2026-12-04T10:39:54Z,2026-12-04T17:38:00Z,claim,,"says he ""burnt my hands"" trading the RBI decision, expected a fall; no position was posted before, so nothing to tie it to; stops Nifty/Sensex views for some time"
 78275,2026-12-04T10:44:50Z,2026-12-04T17:38:00Z,claim,,"""Lost 5L in today's trade"": loss on an RBI-day trade never posted as a call"
+78276,2026-12-07T07:46:57Z,2026-12-07T17:39:04Z,other,,"image with ""Will be back soon.""; no position, no open calls"
+78277,2026-12-07T07:49:52Z,2026-12-07T17:39:04Z,other,,"""Learning lessons beyond trading!"" (reply to 78276); no position"
