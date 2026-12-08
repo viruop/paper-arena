@@ -121,3 +121,6 @@ date,agent,trade,nifty_close
 2026-12-03,Intraday short straddle,"Sold the 25,800 straddle at 391.4, bought back at 348.0: +Rs 428",25648.50
 2026-12-04,Intraday futures,"Bought at the open 25,678, stopped out at 25,549: -Rs 1,981",25698.90
 2026-12-04,Intraday short straddle,"Sold the 25,700 straddle at 342.5, bought back at 282.1: +Rs 624",25698.90
+2026-12-07,"Claude, challenged",Switched to 50% NIFTY 50,25921.20
+2026-12-07,Intraday futures,"Bought at the open 25,727, closed at 25,921: +Rs 2,169",25921.20
+2026-12-07,Intraday short straddle,"Sold the 25,750 straddle at 217.9, bought back at 228.1: -Rs 150",25921.20
