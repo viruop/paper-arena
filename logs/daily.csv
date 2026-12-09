@@ -678,3 +678,17 @@ date,agent,holding,value,since_start,trade,nifty_close
 2026-12-07,Weekly option buying (whole lots),"1 lot: Long 25,900 CE, expiry 8 Dec",99219.04,-0.007810,,25921.20
 2026-12-07,Weekly short strangle,"Short 26,450 CE + Short 25,350 PE, expiry 8 Dec",97250.71,-0.027493,,25921.20
 2026-12-07,Weekly short strangle (whole lots),"1 lot: Short 26,450 CE + Short 25,350 PE, expiry 8 Dec",104263.73,0.042637,,25921.20
+2026-12-07,3-day rule + US filter (control),NIFTYBEES,113622.92,0.136229,,25921.20
+2026-12-07,Gold breakdown short (control),Cash,117234.87,0.172349,,25921.20
+2026-12-07,Gold breakout,Cash,100607.84,0.006078,,25921.20
+2026-12-07,Gold/silver reversion,SILVERBEES,81909.03,-0.180910,,25921.20
+2026-12-07,Gold/silver trend,GOLDBEES,90537.53,-0.094625,,25921.20
+2026-12-07,Nifty-gold switch,NIFTYBEES,113622.92,0.136229,,25921.20
+2026-12-08,200-day trend,NIFTY 50,103753.36,0.037534,,25935.35
+2026-12-08,Buy & hold,NIFTY 50,114644.20,0.146442,,25935.35
+2026-12-08,Cash only,Cash,100725.15,0.007252,,25935.35
+2026-12-08,Claude,NIFTY 50,111426.92,0.114269,,25935.35
+2026-12-08,"Claude, challenged",50% NIFTY 50,102377.97,0.023780,,25935.35
+2026-12-08,Golden cross,Cash,100725.15,0.007252,,25935.35
+2026-12-08,Momentum rotation,NIFTY PHARMA,119658.29,0.196583,,25935.35
+2026-12-08,RSI(2) dip-buy,Cash,100725.15,0.007252,,25935.35
