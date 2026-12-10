@@ -504,6 +504,15 @@ id,posted_at,reviewed_at,decision,call_id,note
 78275,2026-12-04T10:44:50Z,2026-12-04T17:38:00Z,claim,,"""Lost 5L in today's trade"": loss on an RBI-day trade never posted as a call"
 78276,2026-12-07T07:46:57Z,2026-12-07T17:39:04Z,other,,"image with ""Will be back soon.""; no position, no open calls"
 78277,2026-12-07T07:49:52Z,2026-12-07T17:39:04Z,other,,"""Learning lessons beyond trading!"" (reply to 78276); no position"
-78278,2026-12-08T12:37:40Z,2026-12-08T17:38:15Z,other,,"invites Rishikesh followers to an in-person meetup on time cycles; no position, no open calls"
-78279,2026-12-08T12:51:02Z,2026-12-08T17:38:15Z,other,,"meetup location update; no position"
-78280,2026-12-08T17:29:23Z,2026-12-08T17:38:15Z,other,,"recap of the meetup session; no position"
+78278,2026-12-08T12:37:40Z,2026-12-09T17:39:02Z,other,,meetup in Rishikesh to introduce time cycles; no position
+78279,2026-12-08T12:51:02Z,2026-12-09T17:39:02Z,other,,meetup location update; no position
+78280,2026-12-08T17:29:23Z,2026-12-09T17:39:02Z,other,,meetup recap with photo; no position
+78281,2026-12-08T17:31:24Z,2026-12-09T17:39:02Z,other,,meetup photo caption; no position
+78282,2026-12-08T17:34:08Z,2026-12-09T17:39:02Z,other,,"plans a session on time cycles; promotion, no position"
+78283,2026-12-08T17:36:59Z,2026-12-09T17:39:02Z,other,,meetup photo and thanks; no position
+78284,2026-12-09T07:11:41Z,2026-12-09T17:39:02Z,other,,appeal for blood donors for a member's accident; not trading
+78285,2026-12-09T07:12:05Z,2026-12-09T17:39:02Z,other,,image with the appeal's details (after 78284); not trading
+78286,2026-12-09T07:14:00Z,2026-12-09T17:39:02Z,other,,blood donation appeal follow-up; not trading
+78287,2026-12-09T07:15:43Z,2026-12-09T17:39:02Z,other,,blood group details for the appeal; not trading
+78288,2026-12-09T07:33:30Z,2026-12-09T17:39:02Z,other,,says donors were found; not trading
+78289,2026-12-09T07:39:16Z,2026-12-09T17:39:02Z,other,,"voice note (transcript): thanks those who offered blood; no position, no open calls"
