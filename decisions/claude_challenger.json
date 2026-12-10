@@ -398,5 +398,55 @@
     "model": "Claude Opus 5.5 (challenger agent)",
     "searches": 3,
     "made_at": "2026-12-07T22:49+05:30"
+  },
+  {
+    "date": "2026-12-08",
+    "position": 0.5,
+    "summary": "Staying at half, unlike Claude's full position: the uptrend, 76% breadth and Brent near $90 keep me in, but my preset condition for going back to full, three straight FII buying sessions, is not met (only 7 Dec, Rs 684 crore, so far), and the Fed decides early on 10 Dec.",
+    "challenged": {
+      "date": "2026-12-08",
+      "position": 1.0
+    },
+    "against": [
+      "Event risk is bunched: after the RBI's bigger-than-expected 0.5-point hike to 6.00% on 4 Dec, the Fed decides early on 10 Dec with a 0.25-point hike expected despite payrolls falling 6,000, US CPI follows that evening and India CPI on 12 Dec, and the S&P 500 fell 1.0% on Monday.",
+      "Nifty failed at 26,000 again: it touched about 26,142 today but closed at 25,935, 1.5% below the 2 Jan high of 26,329, with one close above 26,000 since January (30 Nov) and RSI(2) at 84; a fall of about 1.3% to the rising 20-day (about 25,610) would force Claude out.",
+      "Foreign buying has faded: FIIs net bought just Rs 1,024 crore in 5 sessions, against Rs 19,551 crore in the 5 sessions cited on 2 Dec, and sold on 4 Dec, so only 7 Dec (Rs 684 crore) counts toward my rule of 3 straight buying sessions; DIIs (Rs 6,254 crore) carry the rally."
+    ],
+    "for": [
+      "The trend is up on every horizon: Nifty at 25,935 is 1.4% above its rising 20-day (25,577) and about 8% above its 50-day (24,054) and 200-day (24,002), the 50-day has just crossed above the 200-day, and Nifty is up 3.8%, 9.1% and 11.6% over 1, 3 and 6 months.",
+      "Breadth is broad and improving: on 4 Dec 71% of Nifty stocks were above their 200-day and 76% above their 50-day, up from 44% and 61% a month earlier, and the Nifty Midcap 100 rose 0.82% today while the Nifty was flat.",
+      "Nifty shrugs off bad news: it rose 0.2% on the day of the RBI's surprise 0.5-point hike and 0.87% on 7 Dec, then held flat today after Wall Street fell, while Brent fell a fourth session to about $90, below my $100 cash trigger, and FIIs and DIIs both bought on 7 Dec."
+    ],
+    "decided_by": "Foreign buying has faded: FIIs net bought just Rs 1,024 crore in 5 sessions, against Rs 19,551 crore in the 5 sessions cited on 2 Dec, and sold on 4 Dec, so only 7 Dec (Rs 684 crore) counts toward my rule of 3 straight buying sessions; DIIs (Rs 6,254 crore) carry the rally.",
+    "go_to_cash_if": "Nifty closes below its 20-day average (about 25,610 on 9 Dec, rising), Brent closes above $100, FIIs net sell 3 sessions running, or less than 50% of Nifty stocks are above their 50-day.",
+    "go_fully_in_if": "FIIs net buy 3 sessions running (7 Dec, Rs 684 crore, is the first), with Brent below $95, more than 60% of Nifty stocks above their 50-day and Nifty closing above its 20-day average.",
+    "model": "Claude Opus 5.5 (challenger agent)",
+    "searches": 3,
+    "made_at": "2026-12-08T21:16+05:30"
+  },
+  {
+    "date": "2026-12-09",
+    "position": 0.5,
+    "summary": "Staying at half, unlike Claude's 100%: the uptrend and 82% breadth keep me in, but my test for going back to full, three straight FII buying days, failed on 8 Dec (Rs 10,230 crore sold, mostly a GQG block in Adani Power), and a likely Fed hike, US CPI and India CPI land in three sessions.",
+    "challenged": {
+      "date": "2026-12-09",
+      "position": 1.0
+    },
+    "against": [
+      "Foreign buying, the rally's fuel (a record $16.7 billion in November), has stalled: FIIs sold Rs 10,230 crore on 8 Dec, making the 5-session total minus Rs 9,811 crore, and even net of the GQG block in Adani Power (about Rs 10,153 crore) they were flat, not the 3-day buying run I need.",
+      "The Fed is about 98.5% priced to hike 0.25 point to 4.00-4.25% at 00:30 IST on 10 Dec, so a hawkish 2027 dot plot is the risk, with US 10-year yields near 5.0%; US CPI follows that evening and India CPI on 12 Dec, after the RBI's 0.5-point hike to 6.00% on 4 Dec.",
+      "Nifty keeps stalling at 26,000: it touched about 26,142 on 8 Dec and 26,041 on 9 Dec but closed at 25,935 and 25,963, its only close above it in 11 months (26,150 on 30 Nov) reversed next day, and RSI(2) at 88 is stretched, with the 2 Jan high of 26,329 only 1.4% above."
+    ],
+    "for": [
+      "The trend is up on every horizon: Nifty 25,963 is 1.3% above its 20-day (25,623), 7.7% above its 50-day (24,111) and 8.2% above its 200-day (24,004), the 50-day is above the 200-day, and Nifty is up 3.7% in a month and 9.9% in three.",
+      "Breadth is broad and improving: on 7 Dec, 73% of Nifty stocks were above their 200-day average against 48% a month ago, and 82% were above their 50-day, so the advance is not resting on a few heavyweights.",
+      "Bad news is being absorbed: the 8 Dec FII sale was mostly one GQG block in Adani Power (about Rs 10,153 crore), DIIs bought Rs 14,879 crore that day, Nifty rose for a third session on 9 Dec, and it gained 1.1% in three closes after the RBI's 0.5-point hike on 4 Dec."
+    ],
+    "decided_by": "Foreign buying, the rally's fuel (a record $16.7 billion in November), has stalled: FIIs sold Rs 10,230 crore on 8 Dec, making the 5-session total minus Rs 9,811 crore, and even net of the GQG block in Adani Power (about Rs 10,153 crore) they were flat, not the 3-day buying run I need.",
+    "go_to_cash_if": "Nifty closes below its 20-day (about 25,640, rising), Brent closes above $100, FIIs net sell 3 sessions running (8 Dec is the first), or less than 50% of Nifty stocks are above their 50-day.",
+    "go_fully_in_if": "FIIs net buy 3 sessions running or Nifty closes above its 2026 high of 26,329, with Brent below $95, more than 60% of Nifty stocks above their 50-day and Nifty above its 20-day.",
+    "model": "Claude Opus 5.5 (challenger agent)",
+    "searches": 3,
+    "made_at": "2026-12-09T22:26+05:30"
   }
 ]
