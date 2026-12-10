@@ -124,3 +124,24 @@ date,agent,trade,nifty_close
 2026-12-07,"Claude, challenged",Switched to 50% NIFTY 50,25921.20
 2026-12-07,Intraday futures,"Bought at the open 25,727, closed at 25,921: +Rs 2,169",25921.20
 2026-12-07,Intraday short straddle,"Sold the 25,750 straddle at 217.9, bought back at 228.1: -Rs 150",25921.20
+2026-12-08,Intraday futures,"Bought at the open 25,885, closed at 25,935: +Rs 401",25935.35
+2026-12-08,Intraday short straddle,"Sold the 25,900 straddle at 135.0, stopped out at 175.5: -Rs 516",25935.35
+2026-12-08,Weekly ITM option buying,"Expired with Nifty at 25,935: -Rs 440 on the week",25935.35
+2026-12-08,Weekly ITM option buying,"Bought 25,400 CE at 589.8 (expiry 15 Dec)",25935.35
+2026-12-08,Weekly OTM option buying,"Expired with Nifty at 25,935: -Rs 2,788 on the week",25935.35
+2026-12-08,Weekly OTM option buying,"Bought 26,450 CE at 29.6 (expiry 15 Dec)",25935.35
+2026-12-08,Weekly iron condor,"Expired with Nifty at 25,935: +Rs 951 on the week",25935.35
+2026-12-08,Weekly iron condor,"Sold 26,500 CE at 23.1, sold 25,400 PE at 30.4, bought 27,000 CE at 0.8, bought 24,850 PE at 2.8 (expiry 15 Dec)",25935.35
+2026-12-08,Weekly iron condor (whole lots),"Expired with Nifty at 25,935: +Rs 5,390 on the week",25935.35
+2026-12-08,Weekly iron condor (whole lots),"Sold 26,500 CE at 23.1, sold 25,400 PE at 30.4, bought 27,000 CE at 0.8, bought 24,850 PE at 2.8 (1 lot, expiry 15 Dec)",25935.35
+2026-12-08,Weekly option buying,"Expired with Nifty at 25,935: -Rs 3,126 on the week",25935.35
+2026-12-08,Weekly option buying,"Bought 25,950 CE at 189.7 (expiry 15 Dec)",25935.35
+2026-12-08,Weekly option buying (whole lots),"Expired with Nifty at 25,935: -Rs 15,113 on the week",25935.35
+2026-12-08,Weekly option buying (whole lots),"Bought 25,950 CE at 189.7 (1 lot, expiry 15 Dec)",25935.35
+2026-12-08,Weekly short strangle,"Expired with Nifty at 25,935: +Rs 1,142 on the week",25935.35
+2026-12-08,Weekly short strangle,"Sold 26,500 CE at 23.1, sold 25,400 PE at 30.4 (expiry 15 Dec)",25935.35
+2026-12-08,Weekly short strangle (whole lots),"Expired with Nifty at 25,935: +Rs 6,613 on the week",25935.35
+2026-12-08,Weekly short strangle (whole lots),"Sold 26,500 CE at 23.1, sold 25,400 PE at 30.4 (1 lot, expiry 15 Dec)",25935.35
+2026-12-09,Golden cross,Bought NIFTY 50,25963.35
+2026-12-09,Intraday futures,"Bought at the open 25,938, closed at 25,963: +Rs 92",25963.35
+2026-12-09,Intraday short straddle,"Sold the 25,950 straddle at 355.3, bought back at 333.2: +Rs 197",25963.35
