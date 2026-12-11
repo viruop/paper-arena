@@ -516,3 +516,26 @@ id,posted_at,reviewed_at,decision,call_id,note
 78287,2026-12-09T07:15:43Z,2026-12-09T17:39:02Z,other,,blood group details for the appeal; not trading
 78288,2026-12-09T07:33:30Z,2026-12-09T17:39:02Z,other,,says donors were found; not trading
 78289,2026-12-09T07:39:16Z,2026-12-09T17:39:02Z,other,,"voice note (transcript): thanks those who offered blood; no position, no open calls"
+78290,2026-12-09T17:44:46Z,2026-12-10T17:39:32Z,other,,reminder: Fed decision in 1h15m
+78291,2026-12-09T17:45:10Z,2026-12-10T17:39:32Z,other,,announces a positional gold view
+78292,2026-12-09T17:50:51Z,2026-12-10T17:39:32Z,other,,"forecast with chart: ""I'll be looking for shorting opportunities in gold for positional target 3500$""; plan, no position"
+78294,2026-12-09T17:51:54Z,2026-12-10T17:39:32Z,other,,"forecast, no position"
+78295,2026-12-09T17:59:15Z,2026-12-10T17:39:32Z,other,,"plan: ""probably be looking for shorting opportunities around 3866-3880$ for target 3500$""; no position yet (levels used by call 78303)"
+78296,2026-12-09T17:59:53Z,2026-12-10T17:39:32Z,other,,comment on Fed volatility; no position
+78297,2026-12-09T18:00:08Z,2026-12-10T17:39:32Z,other,,comment: market expects a rate hike
+78298,2026-12-09T18:09:12Z,2026-12-10T17:39:32Z,other,,voice note (transcript): explains positional gold short view before the Fed; no position
+78299,2026-12-09T18:11:19Z,2026-12-10T17:39:32Z,other,,"voice note (transcript): not predicting the Fed move, expects gold downtrend to continue; no position"
+78300,2026-12-09T18:13:07Z,2026-12-10T17:39:32Z,other,,points to the voice notes above
+78301,2026-12-09T18:16:18Z,2026-12-10T17:39:32Z,other,,voice note (transcript): logic of trend following before the Fed; no position
+78302,2026-12-09T18:16:54Z,2026-12-10T17:39:32Z,other,,caption of voice note 78301
+78303,2026-12-10T06:00:57Z,2026-12-10T17:39:32Z,call,78303,"""My entry in gold was triggered as per the plan"" (reply to plan 78295): positional gold short taken"
+78304,2026-12-10T06:10:05Z,2026-12-10T17:39:32Z,other,,claims exit of a Filatex India stock investment never posted as a call; not a tracked market
+78305,2026-12-10T15:41:42Z,2026-12-10T17:39:32Z,needs levels,,"""Position in GOLD. 1:9RR"" with chart image of call 78303; stop only on the image, could be its stop"
+78306,2026-12-10T15:42:35Z,2026-12-10T17:39:32Z,claim,,"""Totally as per the plan"" on his gold view; celebration, no result given"
+78307,2026-12-10T15:44:55Z,2026-12-10T17:39:32Z,call,78307,"""I'll be adding lots at 3730"" (reply to 78305): add to gold short on a break of 3730"
+78308,2026-12-10T16:07:58Z,2026-12-10T17:39:32Z,other,,chart caption explaining the 3730 add (call 78307)
+78309,2026-12-10T16:09:15Z,2026-12-10T17:39:32Z,other,,"""Next trade will probably be in CRUDE... Will share the plan soon""; vague plan"
+78310,2026-12-10T16:39:48Z,2026-12-10T17:39:32Z,other,,"image: ""Dropping a audio, listen to it"""
+78311,2026-12-10T16:47:37Z,2026-12-10T17:39:32Z,claim,78307,"voice note (transcript): ""gold just broke 3730"", the add-on of call 78307 is filled; crude short only an intention, no levels"
+78312,2026-12-10T16:48:39Z,2026-12-10T17:39:32Z,other,,"voice note (transcript): both gold trades are positional, general comment; no new levels"
+78313,2026-12-10T16:55:45Z,2026-12-10T17:39:32Z,other,,voice note (transcript): talks about small-capital followers; no trade
