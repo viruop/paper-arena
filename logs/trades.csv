@@ -145,3 +145,5 @@ date,agent,trade,nifty_close
 2026-12-09,Golden cross,Bought NIFTY 50,25963.35
 2026-12-09,Intraday futures,"Bought at the open 25,938, closed at 25,963: +Rs 92",25963.35
 2026-12-09,Intraday short straddle,"Sold the 25,950 straddle at 355.3, bought back at 333.2: +Rs 197",25963.35
+2026-12-10,Intraday futures,"Bought at the open 25,891, stopped out at 25,762: -Rs 1,995",25719.45
+2026-12-10,Intraday short straddle,"Sold the 25,900 straddle at 314.5, bought back at 311.5: -Rs 12",25719.45

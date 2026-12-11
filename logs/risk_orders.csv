@@ -73,3 +73,5 @@ akash:19600,akash,2026-12-03T10:14:03Z,XAUUSD,sell,open,,,,,0,,,,,,refused,marke
 akash:19659,akash,2026-12-07T10:06:08Z,XAUUSD,buy,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-08T02:10:35Z
 agent-claude-challenged:2026-12-07:sell-NIFTYBEES,agent-claude-challenged,2026-12-07T09:59:00Z,NIFTYBEES,sell,reduce,CNC,295.10,,,9,2655.90,,15.43,,,approved,,,5126.15,,,,5110.72,2026-11-13,2026-12-09T02:14:11Z
 akash:19698,akash,2026-12-09T15:15:04Z,XAUUSD,sell,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-10T06:23:45Z
+agent-golden-cross:2026-12-09:buy-NIFTYBEES,agent-golden-cross,2026-12-09T09:59:00Z,NIFTYBEES,buy,open,CNC,296.03,,,16,4736.48,,1.17,0.0,,approved,,,5000.00,,,,4998.83,2026-11-13,2026-12-11T08:16:06Z
+akash:19738,akash,2026-12-10T17:37:46Z,XAUUSD,buy,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-11T08:16:06Z

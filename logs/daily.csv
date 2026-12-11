@@ -740,3 +740,30 @@ date,agent,holding,value,since_start,trade,nifty_close
 2026-12-10,Golden cross,NIFTY 50,100356.66,0.003567,,25888.30
 2026-12-10,Momentum rotation,NIFTY PHARMA,119994.52,0.199945,,25888.30
 2026-12-10,RSI(2) dip-buy,Cash,100772.12,0.007721,,25888.30
+2026-12-09,3-day rule + US filter (control),NIFTYBEES,113981.00,0.139810,,25963.35
+2026-12-09,Gold breakdown short (control),Cash,117289.53,0.172895,,25963.35
+2026-12-09,Gold breakout,Cash,100654.75,0.006547,,25963.35
+2026-12-09,Gold/silver reversion,SILVERBEES,80695.12,-0.193049,,25963.35
+2026-12-09,Gold/silver trend,GOLDBEES,90085.26,-0.099147,,25963.35
+2026-12-09,Nifty-gold switch,NIFTYBEES,113981.00,0.139810,,25963.35
+2026-12-10,Futures trend (long/short),Long futures (3x),85872.94,-0.141271,,25719.45
+2026-12-10,Futures trend (whole lots),Long 1 lot of futures,105527.17,0.055272,,25719.45
+2026-12-10,Intraday futures,Nothing overnight,106269.17,0.062692,"Bought at the open 25,891, stopped out at 25,762: -Rs 1,995",25719.45
+2026-12-10,Intraday short straddle,Nothing overnight,96005.42,-0.039946,"Sold the 25,900 straddle at 314.5, bought back at 311.5: -Rs 12",25719.45
+2026-12-10,Low-VIX long straddle,Cash,100719.38,0.007194,,25719.45
+2026-12-10,Weekly ITM option buying,"Long 25,400 CE, expiry 15 Dec",100497.06,0.004971,,25719.45
+2026-12-10,Weekly OTM option buying,"Long 26,450 CE, expiry 15 Dec",90307.58,-0.096924,,25719.45
+2026-12-10,Weekly iron condor,"Short 26,500 CE + Short 25,400 PE + Long 27,000 CE + Long 24,850 PE, expiry 15 Dec",99032.93,-0.009671,,25719.45
+2026-12-10,Weekly iron condor (whole lots),"1 lot: Short 26,500 CE + Short 25,400 PE + Long 27,000 CE + Long 24,850 PE, expiry 15 Dec",103553.30,0.035533,,25719.45
+2026-12-10,Weekly option buying,"Long 25,950 CE, expiry 15 Dec",118556.81,0.185568,,25719.45
+2026-12-10,Weekly option buying (whole lots),"1 lot: Long 25,950 CE, expiry 15 Dec",96718.97,-0.032810,,25719.45
+2026-12-10,Weekly short strangle,"Short 26,500 CE + Short 25,400 PE, expiry 15 Dec",97489.64,-0.025104,,25719.45
+2026-12-10,Weekly short strangle (whole lots),"1 lot: Short 26,500 CE + Short 25,400 PE, expiry 15 Dec",104534.25,0.045342,,25719.45
+2026-12-11,200-day trend,NIFTY 50,103092.68,0.030927,,25770.20
+2026-12-11,Buy & hold,NIFTY 50,113914.17,0.139142,,25770.20
+2026-12-11,Cash only,Cash,100795.61,0.007956,,25770.20
+2026-12-11,Claude,NIFTY 50,110717.38,0.107174,,25770.20
+2026-12-11,"Claude, challenged",50% NIFTY 50,102088.42,0.020884,,25770.20
+2026-12-11,Golden cross,NIFTY 50,99898.18,-0.001018,,25770.20
+2026-12-11,Momentum rotation,NIFTY PHARMA,119633.63,0.196336,,25770.20
+2026-12-11,RSI(2) dip-buy,Cash,100795.61,0.007956,,25770.20
