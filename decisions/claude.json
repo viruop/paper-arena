@@ -521,5 +521,39 @@
     "model": "Claude Opus 5.5 (in chat)",
     "searches": 1,
     "made_at": "2026-12-09T22:17+05:30"
+  },
+  {
+    "date": "2026-12-10",
+    "position": 1.0,
+    "summary": "Staying fully in, by the rule: Nifty fell 0.94% to 25,719 after the Fed raised rates and signalled two more rises in 2027, with IT, metals and Reliance leading the fall; it closed just 0.3% above its 20-day average, the plan's exit, which is about 25,665 tomorrow.",
+    "reasons": [
+      "Nifty fell 0.94% to 25,719.45 (Sensex -673 to 83,840), closing near the day's low of 25,704 after touching 26,008; Nifty IT fell 1.85%, Nifty Bank 0.66% to 63,870 and Midcap 50 0.79%, with metals, oil and gas and Reliance among the main drags.",
+      "The Fed raised rates by 0.25 point as expected but signalled two more rises in 2027, and that hawkish outlook weighed on Indian stocks after three days of small gains in Nifty.",
+      "Flows are mixed: FIIs bought Rs 3,412 crore on 9 Dec after selling Rs 10,230 crore on 8 Dec, so over five sessions they are net sellers of Rs 7,687 crore while DIIs bought Rs 18,331 crore.",
+      "Risks: the cushion is only 0.3%, so a small fall tomorrow would trigger the exit; India's November inflation comes on Saturday 12 Dec after the RBI's 0.5-point rise to 6%, and tanker attacks near Hormuz continue.",
+      "The trend rule still holds at the close: Nifty is 0.3% above its 20-day average (25,646, rising) and well above its 50- and 200-day averages, with 82% of Nifty stocks above their 50-day average on 8 Dec, so I stay in and move to cash after a close below it."
+    ],
+    "go_to_cash_if": "Nifty closes below its 20-day average (about 25,665, rising)",
+    "go_fully_in_if": "Already fully in; stays in while Nifty holds above its 20-day average",
+    "model": "Claude Opus 5.5 (in chat)",
+    "searches": 1,
+    "made_at": "2026-12-10T21:05+05:30"
+  },
+  {
+    "date": "2026-12-11",
+    "position": 1.0,
+    "summary": "Staying fully in: Nifty rose 0.79% to 25,922, recovering from an early drop to 25,550, below its 20-day average, as falling crude on Iran de-escalation hopes and foreign buying lifted autos and banks; it closed 0.95% above the average, the plan's exit.",
+    "reasons": [
+      "Nifty rose 0.79% to 25,921.80 (Sensex +765 to 84,605) after opening gap-down at 25,590 and falling to 25,550, below its 20-day average, then recovering to close near the day's high of 25,954; autos, banks and financials led, with Nifty Bank up 1.07%.",
+      "Crude fell on hopes of de-escalation in the Iran conflict, which lifted autos and banks; FIIs bought Rs 4,986 crore on 10 Dec, Kotak Neo reports foreign buying again today, and the rupee was at 92.42 per dollar.",
+      "The early fall followed a sharp overnight drop on Wall Street and in Asia after the Fed's hawkish guidance; buyers stepped in near the 20-day average, though smallcaps fell about 0.3% and BSE breadth was negative (advance-decline 0.83).",
+      "Risks: India's November inflation comes on Saturday 12 Dec after the RBI's 0.5-point rise to 6%; Nifty is again just below the 26,000 hurdle, and over five sessions FIIs are still net sellers of Rs 1,605 crore.",
+      "The trend rule holds: Nifty closed 0.95% above its 20-day average (25,677, rising) and above its 50- and 200-day averages, with 80% of Nifty stocks above their 50-day average on 10 Dec; the intraday dip below the average doesn't count, as the rule uses closes."
+    ],
+    "go_to_cash_if": "Nifty closes below its 20-day average (about 25,710 on Monday, rising)",
+    "go_fully_in_if": "Already fully in; stays in while Nifty holds above its 20-day average",
+    "model": "Claude Opus 5.5 (in chat)",
+    "searches": 1,
+    "made_at": "2026-12-11T21:14+05:30"
   }
 ]
