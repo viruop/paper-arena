@@ -555,5 +555,22 @@
     "model": "Claude Opus 5.5 (in chat)",
     "searches": 1,
     "made_at": "2026-12-11T21:14+05:30"
+  },
+  {
+    "date": "2026-12-14",
+    "position": 1.0,
+    "summary": "Staying fully in: Nifty edged up 0.04% to 25,932 after failing to hold above 26,000 early, as pharma gains offset FMCG and PSU bank selling; it closed 0.83% above its 20-day average, the plan's exit, and November inflation came in at 6.17%, below the 6.3% polls expected.",
+    "reasons": [
+      "Nifty rose 9.70 points (0.04%) to 25,931.50 and the Sensex slipped 2.64 to 84,602.55 in a narrow session; Nifty traded above 26,000 early (26,023) but couldn't hold it, as Nifty Pharma's 1.3% rise was offset by FMCG and PSU banks, with ITC, Trent and TMPV the top losers.",
+      "India's retail inflation, released on Monday, rose to 6.17% in November from 6.09%, the highest of 2026 and above 6% for a second month, with food at 9.04%; it came in below the 6.3% a Reuters poll expected.",
+      "FIIs sold Rs 444 crore on 11 Dec after buying on 9 and 10 Dec, and over five sessions they are net sellers of Rs 1,593 crore while DIIs bought Rs 22,786 crore; the ECB, Bank of England and Bank of Japan decide this week, which could move yields, currencies and FII flows.",
+      "Risks: Nifty closed below 26,000 again, still under its 2 Jan high of 26,329, IT fell 0.7% and midcaps and smallcaps slipped slightly; the exit is close, at about 25,739 on Tuesday and rising, only 0.7% below today's close.",
+      "The trend rule holds: Nifty closed 0.83% above its 20-day average (25,717, rising) and well above its 50-day (24,300) and 200-day (24,006) averages, with 82% of Nifty stocks above their 50-day average on 11 Dec, so the plan stays fully in."
+    ],
+    "go_to_cash_if": "Nifty closes below its 20-day average (about 25,739 on Tuesday, rising)",
+    "go_fully_in_if": "Already fully in; stays in while Nifty holds above its 20-day average",
+    "model": "Claude Opus 5.5 (in chat)",
+    "searches": 2,
+    "made_at": "2026-12-14T16:22+05:30"
   }
 ]

@@ -498,5 +498,30 @@
     "model": "Claude Opus 5.5 (challenger agent)",
     "searches": 3,
     "made_at": "2026-12-11T21:21+05:30"
+  },
+  {
+    "date": "2026-12-14",
+    "position": 0.5,
+    "summary": "Staying at half, unlike Claude's 100%: Nifty closed 0.83% above its rising 20-day average, so no exit, but FIIs net sold Rs 444 crore on 11 Dec, breaking the three-day buying test I set for going back to full, and Nifty again could not hold 26,000 as rates rise.",
+    "challenged": {
+      "date": "2026-12-14",
+      "position": 1.0
+    },
+    "against": [
+      "Rates are rising at home and abroad: the RBI hiked 0.5 point to 6% on 4 Dec, November CPI hit 6.17%, a 2026 high with food at 9.04%, the Fed hiked to 4.00-4.25% on 9 Dec with two more rises seen in 2027, and the S&P 500 fell 2.9% after US CPI; the ECB, BoE and BoJ decide this week.",
+      "Price has stalled: Nifty has closed between 25,648 and 25,963 for nine sessions, failed to hold 26,000 today (26,023 intraday) after touching 26,142 on 8 Dec, and sits 1.5% below the 26,329 high; the exit is only 0.7% away, so one day like 10 Dec's 0.94% fall forces a full exit.",
+      "FIIs net sold Rs 444 crore on 11 Dec, ending a two-day buying run, and Rs 1,593 crore over five sessions, so the rally leans on DIIs' Rs 22,786 crore; the share of Nifty stocks above their 50-day fell from 92% to 82% in a month, and Midcap 50 is up just 0.5% in three months."
+    ],
+    "for": [
+      "The trend is up on every measure: Nifty at 25,932 is 0.83% above its rising 20-day (25,717), 6.7% above its 50-day (24,300) and 8.0% above its 200-day (24,006), the 50-day is above the 200-day, and Nifty is up 10.8% in three months, so the plan's exit has not fired.",
+      "Nifty has weathered every shock: it rose 0.20% on the RBI's 0.5-point hike on 4 Dec, and on 11 Dec rebounded from 25,550 intraday to gain 0.79% despite the Fed hike and a 2.9% S&P 500 fall, while DIIs bought Rs 22,786 crore in five sessions, soaking up the Rs 10,230 crore FII sale of 8 Dec.",
+      "Participation and inputs are healthy: 73% of Nifty stocks are above their 200-day, up from 62% a month ago, and 82% above their 50-day; RSI(14) of 62 is not stretched; November CPI of 6.17% came in below the 6.3% poll; and Brent slipped below $90 on 7 Dec from about $96 on 2 Dec."
+    ],
+    "decided_by": "FIIs net sold Rs 444 crore on 11 Dec, ending a two-day buying run, and Rs 1,593 crore over five sessions, so the rally leans on DIIs' Rs 22,786 crore; the share of Nifty stocks above their 50-day fell from 92% to 82% in a month, and Midcap 50 is up just 0.5% in three months.",
+    "go_to_cash_if": "Nifty closes below its 20-day average (about 25,739 Tuesday, rising), Brent closes above $100, FIIs net sell 3 sessions running, or under 50% of Nifty stocks are above their 50-day",
+    "go_fully_in_if": "FIIs net buy 3 sessions running or Nifty closes above its 2026 high of 26,329, with Brent below $95, over 60% of Nifty stocks above their 50-day and Nifty above its 20-day",
+    "model": "Claude Opus 5.5 (challenger agent)",
+    "searches": 3,
+    "made_at": "2026-12-14T16:29+05:30"
   }
 ]
