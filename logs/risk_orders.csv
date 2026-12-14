@@ -78,3 +78,4 @@ akash:19738,akash,2026-12-10T17:37:46Z,XAUUSD,buy,open,,,,,0,,,,,,refused,market
 akash:19752,akash,2026-12-11T09:25:13Z,XAUUSD,sell,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-11T17:12:31Z
 berlin-other:78303,berlin-other,2026-12-10T06:00:57Z,GOLD,sell,open,,,,,0,,,,,,refused,market,"his gold levels are on a US exchange's price; the Indian route is MCX, and they aren't mapped onto an MCX contract yet (REAL_MONEY.md 2.1)",,,,,,2026-11-13,2026-12-11T18:08:03Z
 berlin-other:78307,berlin-other,2026-12-10T15:44:55Z,GOLD,sell,open,,,,,0,,,,,,refused,market,"his gold levels are on a US exchange's price; the Indian route is MCX, and they aren't mapped onto an MCX contract yet (REAL_MONEY.md 2.1)",,,,,,2026-11-13,2026-12-11T18:08:03Z
+akash:19801,akash,2026-12-14T13:19:04Z,XAUUSD,buy,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-14T16:37:38Z
