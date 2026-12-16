@@ -539,3 +539,62 @@ id,posted_at,reviewed_at,decision,call_id,note
 78311,2026-12-10T16:47:37Z,2026-12-10T17:39:32Z,claim,78307,"voice note (transcript): ""gold just broke 3730"", the add-on of call 78307 is filled; crude short only an intention, no levels"
 78312,2026-12-10T16:48:39Z,2026-12-10T17:39:32Z,other,,"voice note (transcript): both gold trades are positional, general comment; no new levels"
 78313,2026-12-10T16:55:45Z,2026-12-10T17:39:32Z,other,,voice note (transcript): talks about small-capital followers; no trade
+78314,2026-12-11T05:26:04Z,2026-12-15T17:39:31Z,other,,"""Just Beautiful."" image; celebration on gold short, no result given"
+78315,2026-12-11T05:27:35Z,2026-12-15T17:39:31Z,claim,78303,"""Holding 200 Points in GOLD.""; open-profit claim on gold shorts 78303 and 78307"
+78316,2026-12-11T05:31:07Z,2026-12-15T17:39:31Z,other,,promotion: link to his X post
+78317,2026-12-11T05:33:02Z,2026-12-15T17:39:31Z,claim,78303,"""50% target in this position has been achieved, Captured a total of 5.50% fall""; claim on gold shorts 78303/78307"
+78318,2026-12-11T06:24:21Z,2026-12-15T17:39:31Z,other,,"chart caption ""Pure technicals, Consolidation after sharp fall""; commentary, no position"
+78319,2026-12-11T06:35:01Z,2026-12-15T17:39:31Z,claim,,"""Around 37%"" with image; return claim, trade not named"
+78320,2026-12-11T06:35:26Z,2026-12-15T17:39:31Z,claim,,"""From buying price"" (reply to 78319); caption of the 37% claim, trade not named"
+78321,2026-12-11T07:15:39Z,2026-12-15T17:39:31Z,other,,"""Crude heading towards 75$ as told in the audio""; forecast recap, no open crude call"
+78322,2026-12-11T16:20:05Z,2026-12-15T17:39:31Z,other,,"image with no text; crude recap posts around it, no position"
+78323,2026-12-11T16:20:12Z,2026-12-15T17:39:31Z,other,,"image with no text; crude recap posts around it, no position"
+78324,2026-12-11T16:21:24Z,2026-12-15T17:39:31Z,other,,"""CrudeOil made low of 76$""; recap, no open crude call"
+78325,2026-12-11T16:22:13Z,2026-12-15T17:39:31Z,other,,"""7% fall from highs... never changed the view despite multiple stops""; crude recap"
+78326,2026-12-11T16:22:54Z,2026-12-15T17:39:31Z,other,,"image with no text; crude recap, no position"
+78327,2026-12-11T16:25:28Z,2026-12-15T17:39:31Z,other,,recap of his crude bearish view (reply to 78188); no position
+78328,2026-12-11T16:26:02Z,2026-12-15T17:39:31Z,other,,"recap, no position"
+78329,2026-12-11T16:26:32Z,2026-12-15T17:39:31Z,other,,"""Read."" reply to old post 78194; recap"
+78330,2026-12-11T16:26:39Z,2026-12-15T17:39:31Z,other,,"""Read."" reply to old post 78200; recap"
+78331,2026-12-11T16:29:08Z,2026-12-15T17:39:31Z,other,,recap of his 18-min crude video (78231); no position
+78332,2026-12-11T16:31:00Z,2026-12-15T17:39:31Z,other,,crude recap commentary
+78333,2026-12-11T16:31:33Z,2026-12-15T17:39:31Z,other,,"crude recap: ""we never entered longs""; no position"
+78334,2026-12-11T16:33:00Z,2026-12-15T17:39:31Z,other,,"""Plan in gold also remains as it is""; holding, no change to 78303/78307"
+78335,2026-12-12T10:31:28Z,2026-12-15T17:39:31Z,other,,time-cycles lecture delayed; no trade
+78336,2026-12-15T05:36:03Z,2026-12-15T17:39:31Z,other,,"watch alert: ""Keep eyes on nifty puts... decent RR if nifty falls below 25837""; no firm entry (like 78091)"
+78337,2026-12-15T05:38:37Z,2026-12-15T17:39:31Z,other,,"chart: expects 100-point fall below his trend line; ""Keep eye on this opportunity"", no firm entry"
+78338,2026-12-15T05:41:53Z,2026-12-15T17:39:31Z,other,,"""The position in GOLD remains on hold""; no change to 78303/78307"
+78339,2026-12-15T06:03:52Z,2026-12-15T17:39:31Z,other,,plan to post 10 currency trades; no position yet
+78340,2026-12-15T06:21:37Z,2026-12-15T17:39:31Z,needs levels,,"""USD/MXN 15MIN TIMEFRAME / TRADE NUMBER 1/10 / RR - 1:4 ... demand zone / Total entries - 2""; entry, stop and target only on the chart image"
+78341,2026-12-15T06:27:13Z,2026-12-15T17:39:31Z,other,,note to beginners about CFDs; no trade
+78342,2026-12-15T06:29:29Z,2026-12-15T17:39:31Z,other,,commentary on the currency series; no trade
+78343,2026-12-15T06:30:27Z,2026-12-15T17:39:31Z,other,,commentary on the currency series (reply to 78339); no trade
+78344,2026-12-15T06:33:31Z,2026-12-15T17:39:31Z,other,,commentary on trend following; no trade
+78345,2026-12-15T09:33:36Z,2026-12-15T17:39:31Z,other,,"""Nifty's Plan wasn't executed""; gold and USDMXN still open; no change"
+78346,2026-12-15T09:35:09Z,2026-12-15T17:39:31Z,other,,comment on expiry adjustments; no trade
+78347,2026-12-15T09:43:05Z,2026-12-15T17:39:31Z,claim,,"""Bought 25900 pe at 2₹ and sold at 9₹"" after the fact; Nifty option trade never posted before"
+78348,2026-12-15T09:44:06Z,2026-12-15T17:39:31Z,claim,,risk claim for the 25900 PE trade (0.60₹ at risk)
+78349,2026-12-15T09:45:04Z,2026-12-15T17:39:31Z,claim,,reward claim for the 25900 PE trade (1:10+)
+78350,2026-12-15T11:31:57Z,2026-12-15T17:39:31Z,needs levels,,"""USDMXN : Second entry has been triggered. Entered as per plan."" with image; second entry of the 78340 plan, levels only on images"
+78351,2026-12-15T11:32:20Z,2026-12-15T17:39:31Z,other,,"""Same RR - 1:4"" (reply to 78340); caption of the USDMXN trade"
+78352,2026-12-15T11:37:15Z,2026-12-15T17:39:31Z,other,,opened a 1 lakh account for the currency trades; no trade
+78353,2026-12-15T11:37:21Z,2026-12-15T17:39:31Z,other,,"""Just now."" reply to 78352"
+78354,2026-12-15T11:37:35Z,2026-12-15T17:39:31Z,other,,"image with no text, next to his USDMXN position posts (78340, 78355 need levels)"
+78355,2026-12-15T11:41:42Z,2026-12-15T17:39:31Z,other,,"""Position"" screenshot of the USDMXN trade; levels only on the image (asked with 78340)"
+78356,2026-12-15T11:43:04Z,2026-12-15T17:39:31Z,other,,"USDMXN size note (0.5 lot); ""sl has been shown in the position"" (image 78355)"
+78357,2026-12-15T11:44:46Z,2026-12-15T17:39:31Z,other,,advice not to open accounts yet; no trade
+78358,2026-12-15T11:46:05Z,2026-12-15T17:39:31Z,other,,offers demo-account guidance; no trade
+78359,2026-12-15T11:54:57Z,2026-12-15T17:39:31Z,other,,promotion: broker sign-up link
+78360,2026-12-15T11:56:02Z,2026-12-15T17:39:31Z,other,,promotion: broker account and video guide
+78361,2026-12-15T12:56:06Z,2026-12-15T17:39:31Z,other,,"""Guide"" image/video for the demo account; promotion"
+78362,2026-12-15T13:09:34Z,2026-12-15T17:39:31Z,other,,"""Update on USDMXN trade"" image; trade not tagged yet (78340 needs levels)"
+78363,2026-12-15T14:43:17Z,2026-12-15T17:39:31Z,claim,,"""Stopped out and then 1:4RR"" with image; USDMXN trade stopped out (call 78340 not tagged yet, needs levels)"
+78364,2026-12-15T14:44:06Z,2026-12-15T17:39:31Z,claim,,"""Swept the target!!"" image; price reached the USDMXN target after his stop"
+78365,2026-12-15T14:46:33Z,2026-12-15T17:39:31Z,other,,reflection on the currency series; no trade
+78305,2026-12-10T15:41:42Z,2026-12-16T01:32:41Z,update,78303,"chart (sent by user 16 Dec): gold short box 3849.28, stop 3892.46, target 3490.36; stop and target updates for call 78303"
+78340,2026-12-15T06:21:37Z,2026-12-16T01:32:41Z,call,78340,"chart (sent by user 16 Dec): USD/MXN long, stop 19.7901, target 19.8928; trade 1/10, first entry"
+78350,2026-12-15T11:31:57Z,2026-12-16T01:32:41Z,call,78350,"chart (sent by user 16 Dec): USD/MXN second entry, stop 19.78000 (position screenshot 78355), target 19.88486"
+78355,2026-12-15T11:41:42Z,2026-12-16T01:32:41Z,other,78350,"position screenshot (sent by user 16 Dec): USDMXN buy 0.5 at 19.80862, S/L 19.78000; caption of call 78350"
+78362,2026-12-15T13:09:34Z,2026-12-16T01:32:41Z,needs levels,78350,"""Update on USDMXN trade"" image inside open calls 78340/78350; could be an exit or stop move"
+78363,2026-12-15T14:43:17Z,2026-12-16T01:32:41Z,claim,78350,"""Stopped out and then 1:4RR"": sl claim on USD/MXN calls 78340 and 78350"
+78362,2026-12-15T13:09:34Z,2026-12-16T01:34:44Z,update,78350,"account screenshot (sent by user 16 Dec): USDMXN buy 0.5 closed at 19.78000 stop, 12:40 broker time; exit of calls 78350 and 78340"
