@@ -833,3 +833,16 @@ date,agent,holding,value,since_start,trade,nifty_close
 2026-12-15,Momentum rotation,NIFTY PHARMA,122257.64,0.222576,,25900.60
 2026-12-15,Nifty-gold switch,NIFTYBEES,113896.29,0.138963,,25900.60
 2026-12-15,RSI(2) dip-buy,Cash,100842.60,0.008426,,25900.60
+2026-12-15,Futures trend (long/short),Long futures (3x),87474.22,-0.125258,,25900.60
+2026-12-15,Futures trend (whole lots),Long 1 lot of futures,107764.47,0.077645,,25900.60
+2026-12-15,Intraday futures,Nothing overnight,106224.61,0.062246,"Bought at the open 26,017, stopped out at 25,887: -Rs 1,994",25900.60
+2026-12-15,Intraday short straddle,Nothing overnight,94442.53,-0.055575,"Sold the 26,000 straddle at 179.2, stopped out at 233.0: -Rs 668",25900.60
+2026-12-15,Low-VIX long straddle,Cash,100789.27,0.007893,,25900.60
+2026-12-15,Weekly ITM option buying,"Long 25,400 CE, expiry 22 Dec",101220.20,0.012202,"Expired with Nifty at 25,901: -Rs 363 on the week; Bought 25,400 CE at 623.4 (expiry 22 Dec)",25900.60
+2026-12-15,Weekly OTM option buying,"Long 26,400 CE, expiry 22 Dec",90163.98,-0.098360,"Expired with Nifty at 25,901: -Rs 2,727 on the week; Bought 26,400 CE at 50.1 (expiry 22 Dec)",25900.60
+2026-12-15,Weekly iron condor,"Short 26,450 CE + Short 25,350 PE + Long 26,950 CE + Long 24,850 PE, expiry 22 Dec",99497.78,-0.005022,"Expired with Nifty at 25,901: +Rs 665 on the week; Sold 26,450 CE at 41.1, sold 25,350 PE at 22.6, bought 26,950 CE at 6.2, bought 24,850 PE at 4.9 (expiry 22 Dec)",25900.60
+2026-12-15,Weekly iron condor (whole lots),"1 lot: Short 26,450 CE + Short 25,350 PE + Long 26,950 CE + Long 24,850 PE, expiry 22 Dec",104075.71,0.040757,"Expired with Nifty at 25,901: +Rs 3,728 on the week; Sold 26,450 CE at 41.1, sold 25,350 PE at 22.6, bought 26,950 CE at 6.2, bought 24,850 PE at 4.9 (1 lot, expiry 22 Dec)",25900.60
+2026-12-15,Weekly option buying,"Long 25,900 CE, expiry 22 Dec",117518.17,0.175182,"Expired with Nifty at 25,901: -Rs 3,515 on the week; Bought 25,900 CE at 240.2 (expiry 22 Dec)",25900.60
+2026-12-15,Weekly option buying (whole lots),"1 lot: Long 25,900 CE, expiry 22 Dec",96021.12,-0.039789,"Expired with Nifty at 25,901: -Rs 11,845 on the week; Bought 25,900 CE at 240.2 (1 lot, expiry 22 Dec)",25900.60
+2026-12-15,Weekly short strangle,"Short 26,450 CE + Short 25,350 PE, expiry 22 Dec",97973.89,-0.020261,"Expired with Nifty at 25,901: +Rs 704 on the week; Sold 26,450 CE at 41.1, sold 25,350 PE at 22.6 (expiry 22 Dec)",25900.60
+2026-12-15,Weekly short strangle (whole lots),"1 lot: Short 26,450 CE + Short 25,350 PE, expiry 22 Dec",105088.19,0.050882,"Expired with Nifty at 25,901: +Rs 4,022 on the week; Sold 26,450 CE at 41.1, sold 25,350 PE at 22.6 (1 lot, expiry 22 Dec)",25900.60
