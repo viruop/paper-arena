@@ -1,6 +1,7 @@
 {
- "checked_at": "2026-12-16T01:41:44Z",
+ "checked_at": "2026-12-16T02:32:15Z",
  "hour": "2026-12-15T12:00Z",
- "ok": false,
- "error": "Dukascopy XAUUSD 2026-12-15 12h: HTTP Error 503: Service Unavailable"
+ "ok": true,
+ "minutes": 60,
+ "last_bid": 3705.355
 }

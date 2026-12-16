@@ -80,3 +80,5 @@ berlin-other:78303,berlin-other,2026-12-10T06:00:57Z,GOLD,sell,open,,,,,0,,,,,,r
 berlin-other:78307,berlin-other,2026-12-10T15:44:55Z,GOLD,sell,open,,,,,0,,,,,,refused,market,"his gold levels are on a US exchange's price; the Indian route is MCX, and they aren't mapped onto an MCX contract yet (REAL_MONEY.md 2.1)",,,,,,2026-11-13,2026-12-11T18:08:03Z
 akash:19801,akash,2026-12-14T13:19:04Z,XAUUSD,buy,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-14T16:37:38Z
 akash:19828,akash,2026-12-15T16:27:49Z,NAS100,sell,open,,,,,0,,,,,,refused,market,NAS100 is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-16T02:31:22Z
+berlin-other:78340,berlin-other,2026-12-15T06:21:37Z,USDMXN,buy,open,,,,,0,,,,,,refused,market,"USDMXN isn't on the engine's list (GOLDBEES, NIFTYBEES, SILVERBEES and the MCX contracts in zerodha.py)",,,,,,2026-11-13,2026-12-16T03:44:21Z
+berlin-other:78350,berlin-other,2026-12-15T11:31:57Z,USDMXN,buy,open,,,,,0,,,,,,refused,market,"USDMXN isn't on the engine's list (GOLDBEES, NIFTYBEES, SILVERBEES and the MCX contracts in zerodha.py)",,,,,,2026-11-13,2026-12-16T03:44:21Z
