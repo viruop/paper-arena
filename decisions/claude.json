@@ -572,5 +572,22 @@
     "model": "Claude Opus 5.5 (in chat)",
     "searches": 2,
     "made_at": "2026-12-14T16:22+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "position": 1.0,
+    "summary": "Staying fully in: Nifty slipped 0.12% to 25,901 after an early rise above 26,000 on the India-US interim trade deal faded, as banks and realty fell while pharma and autos rose; it closed 0.6% above its 20-day average, the plan's exit, and FIIs bought for a second day.",
+    "reasons": [
+      "Nifty fell 30.90 points (0.12%) to 25,900.60 and the Sensex 142.64 to 84,459.91; Nifty traded above 26,000 early (26,015) but faded for a second day, as Nifty Bank fell 0.48% and realty slipped, while Nifty Pharma rose 1.2% and Nifty Auto 0.81%.",
+      "India and the US announced overnight at the G20 that talks on an interim trade deal were substantially concluded, with a proposed 17% US tariff on about 30% of India's exports and relief for $48 billion; the rupee rose 20 paise, though the text still needs legal scrubbing and signing.",
+      "FIIs bought Rs 1,068 crore on 15 Dec after Rs 1,742 crore on 14 Dec, and Rs 10,764 crore over five sessions, while DIIs sold Rs 2,476 crore today; Brent traded near $83.81 after rising on supply worries.",
+      "Risks: Nifty has failed at 26,000 two days running and is still below its 2 Jan high of 26,329; retail inflation is at 6.17%, a 2026 high, after the RBI's rise to 6%, and the exit is close, at about 25,766 on Wednesday, only 0.5% below today's close.",
+      "The trend rule holds: Nifty closed 0.6% above its 20-day average (25,747, rising) and well above its 50-day (24,369) and 200-day (24,008) averages, with 80% of Nifty stocks above their 50-day average and 75% above their 200-day, so the plan stays fully in."
+    ],
+    "go_to_cash_if": "Nifty closes below its 20-day average (about 25,766 on Wednesday, rising)",
+    "go_fully_in_if": "Already fully in; stays in while Nifty holds above its 20-day average",
+    "model": "Claude Opus 5.5 (in chat)",
+    "searches": 2,
+    "made_at": "2026-12-15T20:57+05:30"
   }
 ]

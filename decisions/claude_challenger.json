@@ -523,5 +523,30 @@
     "model": "Claude Opus 5.5 (challenger agent)",
     "searches": 3,
     "made_at": "2026-12-14T16:29+05:30"
+  },
+  {
+    "date": "2026-12-15",
+    "position": 0.5,
+    "summary": "Staying at half, unlike Claude's 100%: Nifty is 0.6% above its rising 20-day average, so no exit, but it faded from 26,015 for a second day despite the trade deal, and FIIs have bought only two sessions running, one short of my test for going back to full.",
+    "challenged": {
+      "date": "2026-12-15",
+      "position": 1.0
+    },
+    "against": [
+      "Nifty faded from 26,015 to 25,900.60, a second straight failure above 26,000 even on the India-US trade deal, and is still 1.6% below the 2 Jan high of 26,329, while FIIs have bought only two sessions running; neither a breakout nor three straight FII buying days backs going full.",
+      "Nifty has gone nowhere since 7 Dec (25,921 then, 25,900.60 now) while its rising 20-day average, the exit, climbed to 25,747, cutting the cushion from 1.5% to 0.6%; at about 20-25 points a day, six to eight flat sessions could trigger the exit, a costly whipsaw at 100%.",
+      "Rates are rising at home and abroad: the RBI lifted its rate 0.5 point to 6% on 4 Dec with CPI at a 2026-high 6.17%, the Fed hiked to 4.00-4.25% on 9 Dec and projects two more rises in 2027, the S&P 500 fell 2.9% on US CPI day (10 Dec), and DIIs sold Rs 2,476 crore today."
+    ],
+    "for": [
+      "The trend rule holds on every average: Nifty at 25,900.60 is 0.6% above its rising 20-day (25,747), 6.3% above its 50-day (24,369) and 7.9% above its 200-day (24,008), up 12.0% in three months and 16.5% from the 8 Oct low of 22,232.",
+      "Participation is broad: 80% of Nifty 50 stocks are above their 50-day average and 75% above their 200-day, up from 62% a month ago, so the advance rests on most of the index, far above the 50% level that would warn of a broken rally.",
+      "Flows and news support it: FIIs bought Rs 10,764 crore in five sessions, including Rs 1,742 crore on 14 Dec and Rs 1,068 crore on 15 Dec, the India-US interim trade deal was substantially concluded, Brent near $83.81 is far below $95, and no events are scheduled in the next 7 days."
+    ],
+    "decided_by": "Nifty faded from 26,015 to 25,900.60, a second straight failure above 26,000 even on the India-US trade deal, and is still 1.6% below the 2 Jan high of 26,329, while FIIs have bought only two sessions running; neither a breakout nor three straight FII buying days backs going full.",
+    "go_to_cash_if": "Nifty closes below its 20-day average (about 25,766 Wednesday, rising), Brent closes above $100, FIIs net sell 3 sessions running, or under 50% of Nifty stocks are above their 50-day",
+    "go_fully_in_if": "FIIs net buy 3 sessions running (16 Dec would be the third) or Nifty closes above 26,329, with Brent below $95, over 60% of Nifty stocks above their 50-day and Nifty above its 20-day",
+    "model": "Claude Opus 5.5 (challenger agent)",
+    "searches": 3,
+    "made_at": "2026-12-15T21:02+05:30"
   }
 ]
