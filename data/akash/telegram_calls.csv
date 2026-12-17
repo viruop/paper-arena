@@ -45,3 +45,4 @@ id,posted_at,kind,instrument,side,entry_type,entry,stop,target,rr,horizon,event_
 19752,2026-12-11T09:25:13Z,signal,XAUUSD,short,market,,3733.474,3725.329|3720.985,,scalp,,,,yes,"Posts 19752+19753+19754: ""GOLD sell now / Stops:- 3733.474 / Target 1 :-3725.329 / Target 2:-3720.985"" (read automatically)"
 19801,2026-12-14T13:19:04Z,signal,XAUUSD,long,market,,3694.221,3705.411,,scalp,,,,yes,"Posts 19801+19802+19803: ""GOLD BUY NOW / Stops:- 3694.221 / Target :- 3705.411 / Done, Target hit 🤑🤑🤑"" (read automatically)"
 19828,2026-12-15T16:27:49Z,signal,NAS100,short,market,,26126.95,26020.84|25965.45,,scalp,,,,yes,"Posts 19828+19829: ""Nas100 Sell now / Stops:-26126.95 / Target 1:-26020.84 / Target 2:-25965.45"" (read automatically)"
+19877,2026-12-17T13:20:14Z,signal,XAUUSD,short,limit,3691.478,3698.872,3684.085|3676.567,,scalp,,,,yes,"Posts 19877: ""GOLD SELL LIMIT :- 3691.478 / Stops:-3698.872 / Target 1:-3684.085 / Target 2:-3676.567"" (read automatically)"
