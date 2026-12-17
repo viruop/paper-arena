@@ -589,5 +589,22 @@
     "model": "Claude Opus 5.5 (in chat)",
     "searches": 2,
     "made_at": "2026-12-15T20:57+05:30"
+  },
+  {
+    "date": "2026-12-16",
+    "position": 0.0,
+    "summary": "Going to cash, as planned: Nifty fell 0.90% to 25,667, its first close below its 20-day average (25,761) since 23 Oct, as IT fell 2.7% and banks 1.3% in a global sell-off and a snag in India-EU talks; the 50- and 200-day averages still rise, so it goes back in above the 20-day.",
+    "reasons": [
+      "Nifty fell 233.90 points (0.90%) to 25,666.70 and the Sensex 922.59 (1.09%) to 83,537.32; Nifty IT fell 2.71% (HCL Tech -4.4%, Infosys -3.1%), Nifty Bank 1.30% (SBI -4.1%) and the Nifty Midcap 100 and Smallcap 100 about 0.8% each.",
+      "Kotak Neo blamed IT selling, a failure to resolve differences with the EU over an investment protection pact and a global sell-off; Liquide cited worries about AI investment, persistent inflation and further Fed rate rises.",
+      "The exit rule fired: Nifty closed 0.37% below its 20-day average (25,761), its first close below it since 23 Oct, after failing above 26,000 on 14 and 15 Dec; going to cash on such a close has been the plan since the 2 Nov decision to go fully in, so it is followed.",
+      "Against selling: the 50-day (24,431) and 200-day (24,008) averages still rise, 80% of Nifty stocks were above their 50-day on 15 Dec, FIIs bought on 14 and 15 Dec, and RSI(2) at 10 marks a short-term oversold market that often bounces, so this exit may prove a whipsaw.",
+      "Nifty is 7.8% above 23,811, the 3 Nov close at which Claude's full position was filled; in cash the money earns about 6% a year, each switch costs 0.10%, and it goes back in when Nifty closes back above its 20-day average (about 25,789 on Thursday), the mirror of the exit."
+    ],
+    "go_to_cash_if": "Already in cash from Thursday's close; stays out while Nifty is below its 20-day average",
+    "go_fully_in_if": "Nifty closes back above its 20-day average (about 25,789 on Thursday, rising)",
+    "model": "Claude Opus 5.5 (in chat)",
+    "searches": 2,
+    "made_at": "2026-12-16T19:02+05:30"
   }
 ]
