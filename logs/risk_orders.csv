@@ -82,3 +82,4 @@ akash:19801,akash,2026-12-14T13:19:04Z,XAUUSD,buy,open,,,,,0,,,,,,refused,market
 akash:19828,akash,2026-12-15T16:27:49Z,NAS100,sell,open,,,,,0,,,,,,refused,market,NAS100 is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-16T02:31:22Z
 berlin-other:78340,berlin-other,2026-12-15T06:21:37Z,USDMXN,buy,open,,,,,0,,,,,,refused,market,"USDMXN isn't on the engine's list (GOLDBEES, NIFTYBEES, SILVERBEES and the MCX contracts in zerodha.py)",,,,,,2026-11-13,2026-12-16T03:44:21Z
 berlin-other:78350,berlin-other,2026-12-15T11:31:57Z,USDMXN,buy,open,,,,,0,,,,,,refused,market,"USDMXN isn't on the engine's list (GOLDBEES, NIFTYBEES, SILVERBEES and the MCX contracts in zerodha.py)",,,,,,2026-11-13,2026-12-16T03:44:21Z
+akash:19877,akash,2026-12-17T13:20:14Z,XAUUSD,sell,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-17T20:37:52Z

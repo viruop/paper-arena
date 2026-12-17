@@ -854,3 +854,22 @@ date,agent,holding,value,since_start,trade,nifty_close
 2026-12-16,Golden cross,NIFTY 50,99601.63,-0.003984,,25693.70
 2026-12-16,Momentum rotation,NIFTY PHARMA,121722.43,0.217224,,25693.70
 2026-12-16,RSI(2) dip-buy,Cash,100866.11,0.008661,,25693.70
+2026-12-16,3-day rule + US filter (control),NIFTYBEES,112914.46,0.129145,,25666.70
+2026-12-16,Futures trend (long/short),Long futures (3x),85282.55,-0.147174,,25666.70
+2026-12-16,Futures trend (whole lots),Long 1 lot of futures,104684.55,0.046846,,25666.70
+2026-12-16,Gold breakdown short (control),Cash,117426.30,0.174263,,25666.70
+2026-12-16,Gold breakout,Cash,100772.12,0.007721,,25666.70
+2026-12-16,Gold/silver reversion,SILVERBEES,75605.41,-0.243946,,25666.70
+2026-12-16,Gold/silver trend,GOLDBEES,87346.10,-0.126539,,25666.70
+2026-12-16,Intraday futures,Nothing overnight,104291.35,0.042914,"Bought at the open 25,791, stopped out at 25,662: -Rs 1,958",25666.70
+2026-12-16,Intraday short straddle,Nothing overnight,94797.15,-0.052029,"Sold the 25,800 straddle at 398.7, bought back at 363.8: +Rs 333",25666.70
+2026-12-16,Low-VIX long straddle,Cash,100812.57,0.008126,,25666.70
+2026-12-16,Nifty-gold switch,NIFTYBEES,112914.46,0.129145,,25666.70
+2026-12-16,Weekly ITM option buying,"Long 25,400 CE, expiry 22 Dec",100004.68,0.000047,,25666.70
+2026-12-16,Weekly OTM option buying,"Long 26,400 CE, expiry 22 Dec",88261.53,-0.117385,,25666.70
+2026-12-16,Weekly iron condor,"Short 26,450 CE + Short 25,350 PE + Long 26,950 CE + Long 24,850 PE, expiry 22 Dec",99486.92,-0.005131,,25666.70
+2026-12-16,Weekly iron condor (whole lots),"1 lot: Short 26,450 CE + Short 25,350 PE + Long 26,950 CE + Long 24,850 PE, expiry 22 Dec",104061.59,0.040616,,25666.70
+2026-12-16,Weekly option buying,"Long 25,900 CE, expiry 22 Dec",115447.10,0.154471,,25666.70
+2026-12-16,Weekly option buying (whole lots),"1 lot: Long 25,900 CE, expiry 22 Dec",94185.56,-0.058144,,25666.70
+2026-12-16,Weekly short strangle,"Short 26,450 CE + Short 25,350 PE, expiry 22 Dec",97965.50,-0.020345,,25666.70
+2026-12-16,Weekly short strangle (whole lots),"1 lot: Short 26,450 CE + Short 25,350 PE, expiry 22 Dec",105076.93,0.050769,,25666.70
