@@ -606,5 +606,22 @@
     "model": "Claude Opus 5.5 (in chat)",
     "searches": 2,
     "made_at": "2026-12-16T19:02+05:30"
+  },
+  {
+    "date": "2026-12-17",
+    "position": 0.0,
+    "summary": "Staying in cash: Nifty ended flat at 25,660, 0.48% below its 20-day average (25,783), after recovering from an early fall to 25,596 as banks and pharma offset another slide in IT; Claude goes back in when Nifty closes above that average, about 25,797 on Friday.",
+    "reasons": [
+      "Nifty slipped 6.45 points (0.03%) to 25,660.25 while the Sensex rose 49.23 to 83,586.55, after opening lower at 25,596; Nifty Bank rose 0.52% and Nifty Pharma 1.37%, while Nifty IT fell 2.10% for a second day, and the Smallcap 100 rose 0.92%.",
+      "Nifty closed 0.48% below its 20-day average (25,783), so the condition set on 16 Dec for going back in, a close back above that average, is not met; Claude's switch to cash was filled at today's close and it stays there.",
+      "For going back: FIIs bought Rs 1,984 crore on 16 Dec, a third straight buying day and Rs 9,336 crore over five sessions; the 50-day (24,489) and 200-day (24,009) averages still rise, and RSI(2) at 10 shows a short-term oversold market.",
+      "Against: Nifty failed at 26,000 on 14 and 15 Dec and is now below its 20-day average, Nifty IT has fallen 4.8% in two days, retail inflation is 6.17% after the RBI's rise to 6%, and investors are weighing elevated interest rates.",
+      "In cash the money earns about 6% a year and each switch costs 0.10%; Claude goes back fully in when Nifty closes above its 20-day average, about 25,797 on Friday, 0.5% above today's close."
+    ],
+    "go_to_cash_if": "In cash since Thursday's close; stays out while Nifty is below its 20-day average",
+    "go_fully_in_if": "Nifty closes back above its 20-day average (about 25,797 on Friday)",
+    "model": "Claude Opus 5.5 (in chat)",
+    "searches": 1,
+    "made_at": "2026-12-17T19:06+05:30"
   }
 ]

@@ -573,5 +573,30 @@
     "model": "Claude Opus 5.5 (challenger agent)",
     "searches": 3,
     "made_at": "2026-12-16T19:08+05:30"
+  },
+  {
+    "date": "2026-12-17",
+    "position": 0.0,
+    "summary": "Staying in cash with Claude, as I said I would: Nifty closed at 25,660, 0.48% below its rising 20-day average of 25,783, and though FII buying, breadth and Brent near $88-89 meet my other tests, I go back in only on a close above that average.",
+    "challenged": {
+      "date": "2026-12-17",
+      "position": 0.0
+    },
+    "against": [
+      "The long-term trend is still up: Nifty at 25,660 is 6.9% above its rising 200-day average (24,009) and 4.8% above its 50-day (24,489), and 75% of Nifty stocks were above their 200-day on 15 Dec against 62% a month ago, so a 0.48% slip below the 20-day is a thin reason to hold nothing.",
+      "Every other test for going back in is met: FIIs bought Rs 1,984 crore on 16 Dec, a third straight buying day and Rs 9,336 crore in five sessions, 80% of Nifty stocks were above their 50-day on 15 Dec, and Brent was near $88-89 on 17 Dec, under my $95 line, so only the 20-day close is missing.",
+      "The dip is narrow and oversold: RSI(2) is 10, Nifty recovered from an early 25,596 to close flat while Nifty Bank rose 0.52%, Pharma 1.37% and the Smallcap 100 0.92%, so IT's 4.8% two-day fall did the damage, and with no events scheduled in the next 7 days a bounce of 0.5% retakes the 20-day."
+    ],
+    "for": [
+      "The preset 20-day rule says stay out: Nifty closed at 25,660, 0.48% below its 20-day average (25,783) for a second straight day, the first such closes since 23 Oct, and below its 5-day (25,816), so the short-term trend is down and buying back now risks a whipsaw at 0.10% a switch.",
+      "Rates are rising against stocks: the RBI raised its rate 0.5 points to 6%, the Fed hiked on 9 Dec and signalled two more rises in 2027, India's November CPI rose to 6.17% with food inflation at 9.04%, and US core producer prices rose 0.4% against 0.2% forecast on 15 Dec.",
+      "The rally has stalled: Nifty failed at 26,000 on 14 and 15 Dec, is 2.5% below its 2 Jan high of 26,329, has gained 1.7% in a month against 10.3% in three, IT has lost 4.8% in two days, and Brent rose 1.7% on 17 Dec as Middle East tensions escalated, after Iran's mine claims of 13-14 Dec."
+    ],
+    "decided_by": "The preset 20-day rule says stay out: Nifty closed at 25,660, 0.48% below its 20-day average (25,783) for a second straight day, the first such closes since 23 Oct, and below its 5-day (25,816), so the short-term trend is down and buying back now risks a whipsaw at 0.10% a switch.",
+    "go_to_cash_if": "Already in cash; I stay out while Nifty closes below its 20-day average (about 25,797 Friday, rising) or Brent closes above $100",
+    "go_fully_in_if": "Nifty closes above its 20-day average (about 25,797 Fri, rising) with FIIs buying 3 sessions running, Brent under $95 and over 60% of stocks above their 50-day; a 20-day close alone means half",
+    "model": "Claude Opus 5.5 (challenger agent)",
+    "searches": 3,
+    "made_at": "2026-12-17T19:12+05:30"
   }
 ]
