@@ -93,3 +93,8 @@ id,call_id,posted_at,action,detail,price,trigger,verdict,note,added_by
 78380,78373,2026-12-16T07:58:53Z,claim,,,,,"""Holding as it is, had 40 points profits in options but nifty reversed from lows.. Trade is now in just 10 points profit"". Open-profit claim; not checked: the call is not scored yet.",claude
 78396,78373,2026-12-16T08:58:29Z,claim,,,,,"""Nifty's trade hits 50% target, still holding.."". Not checked: the call is not scored yet.",claude
 78397,78373,2026-12-16T10:03:39Z,claim,,,,,"""The trade achieved 55% target in Intraday! Carrying Nifty's trade as BTST."" Posted after the close; the call is scored as intraday, so the carry is outside its window. Not checked: the call is not scored yet.",claude
+78419,78417,2026-12-16T18:01:46Z,claim,,,,,"""And there you go boys!"" two minutes after the call. Not checked: option premiums are not scored.",claude
+78420,78417,2026-12-16T18:02:29Z,claim,,,,,"""100% returns live!"" Not checked: option premiums are not scored.",claude
+78432,78417,2026-12-16T18:24:01Z,exit,,,,,"""Closing!"" with an image at 18:24 UTC (11:54 pm IST), at the MCX close on crude expiry; read as the end of his crude options position.",claude
+78436,78373,2026-12-17T03:54:24Z,claim,tp,,,,"""Niffy's trade hits the target!!"" (reply to 78397), the morning after he carried it as BTST. Not checked: the call is not scored yet (held by 78372, needs levels); the call is intraday, so the overnight move is outside its window.",claude
+78437,78373,2026-12-17T03:55:46Z,claim,,,,,"""Booked more than 100% returns in this trade!!"" (options). Not checked: the call is not scored yet.",claude
