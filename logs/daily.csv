@@ -881,3 +881,9 @@ date,agent,holding,value,since_start,trade,nifty_close
 2026-12-17,Golden cross,NIFTY 50,99471.96,-0.005280,,25660.25
 2026-12-17,Momentum rotation,NIFTY PHARMA,123179.97,0.231800,,25660.25
 2026-12-17,RSI(2) dip-buy,Cash,100889.62,0.008896,,25660.25
+2026-12-17,3-day rule + US filter (control),NIFTYBEES,112668.04,0.126680,,25660.25
+2026-12-17,Gold breakdown short (control),Cash,117453.67,0.174537,,25660.25
+2026-12-17,Gold breakout,Cash,100795.61,0.007956,,25660.25
+2026-12-17,Gold/silver reversion,SILVERBEES,77532.42,-0.224676,,25660.25
+2026-12-17,Gold/silver trend,GOLDBEES,87926.36,-0.120736,,25660.25
+2026-12-17,Nifty-gold switch,NIFTYBEES,112668.04,0.126680,,25660.25

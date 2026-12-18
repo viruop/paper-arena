@@ -84,3 +84,5 @@ berlin-other:78340,berlin-other,2026-12-15T06:21:37Z,USDMXN,buy,open,,,,,0,,,,,,
 berlin-other:78350,berlin-other,2026-12-15T11:31:57Z,USDMXN,buy,open,,,,,0,,,,,,refused,market,"USDMXN isn't on the engine's list (GOLDBEES, NIFTYBEES, SILVERBEES and the MCX contracts in zerodha.py)",,,,,,2026-11-13,2026-12-16T03:44:21Z
 akash:19877,akash,2026-12-17T13:20:14Z,XAUUSD,sell,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-17T20:37:52Z
 berlin-other:78417,berlin-other,2026-12-16T17:59:33Z,CRUDE,buy,open,OPT,,,,0,,,,,,refused,market,options aren't in the engine yet: there are no intraday option prices to size or check an order,,,,,,2026-11-13,2026-12-18T09:45:49Z
+agent-claude:2026-12-17:sell-NIFTYBEES,agent-claude,2026-12-17T09:59:00Z,NIFTYBEES,sell,close,CNC,292.62,,,18,5267.16,,15.55,,,approved,,,5501.32,,,,5485.77,2026-11-13,2026-12-18T20:29:40Z
+agent-claude-challenged:2026-12-17:sell-NIFTYBEES,agent-claude-challenged,2026-12-17T09:59:00Z,NIFTYBEES,sell,close,CNC,292.62,,,8,2340.96,,15.42,,,approved,,,5090.88,,,,5075.46,2026-11-13,2026-12-18T20:29:40Z
