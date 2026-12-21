@@ -86,3 +86,5 @@ akash:19877,akash,2026-12-17T13:20:14Z,XAUUSD,sell,open,,,,,0,,,,,,refused,marke
 berlin-other:78417,berlin-other,2026-12-16T17:59:33Z,CRUDE,buy,open,OPT,,,,0,,,,,,refused,market,options aren't in the engine yet: there are no intraday option prices to size or check an order,,,,,,2026-11-13,2026-12-18T09:45:49Z
 agent-claude:2026-12-17:sell-NIFTYBEES,agent-claude,2026-12-17T09:59:00Z,NIFTYBEES,sell,close,CNC,292.62,,,18,5267.16,,15.55,,,approved,,,5501.32,,,,5485.77,2026-11-13,2026-12-18T20:29:40Z
 agent-claude-challenged:2026-12-17:sell-NIFTYBEES,agent-claude-challenged,2026-12-17T09:59:00Z,NIFTYBEES,sell,close,CNC,292.62,,,8,2340.96,,15.42,,,approved,,,5090.88,,,,5075.46,2026-11-13,2026-12-18T20:29:40Z
+akash:19940,akash,2026-12-20T06:53:59Z,BTCUSD,sell,open,,,,,0,,,,,,refused,market,BTCUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-21T16:33:46Z
+akash:19961,akash,2026-12-21T10:51:11Z,XAUUSD,buy,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-21T16:33:46Z
