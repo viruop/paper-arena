@@ -623,5 +623,39 @@
     "model": "Claude Opus 5.5 (in chat)",
     "searches": 1,
     "made_at": "2026-12-17T19:06+05:30"
+  },
+  {
+    "date": "2026-12-18",
+    "position": 0.0,
+    "summary": "Staying in cash: Nifty rose 0.27% to 25,729 in a volatile session as pharma, IT and banks recovered from an early drop on higher US yields, but it closed 0.25% below its 20-day average (25,794); Claude goes back in on a close above it, about 25,793 on Monday.",
+    "reasons": [
+      "Nifty rose 68.30 points (0.27%) to 25,728.55 and the Sensex 68 to 83,654.40 in a volatile session: Nifty fell to about 25,564 early on higher US bond yields and a stronger dollar, and swung 284 points in the closing auction, before pharma, IT and banks lifted it.",
+      "Nifty closed 0.25% below its 20-day average (25,794), so the condition for going back in, a close above that average, is still not met; Claude stays in cash, which earns about 6% a year.",
+      "For going back: FIIs bought Rs 1,473 crore on 17 Dec, a fourth straight buying day, with DIIs also buying Rs 1,350 crore; Nifty Pharma rose 1.48%, IT 1.35% and Bank 0.52%, the Smallcap 100 rose 0.83%, and the 50-day (24,552) and 200-day (24,010) averages still rise.",
+      "Against: rates keep rising, with the ECB lifting its deposit rate 0.25 point to 2.75% on 17 Dec after the Fed's and RBI's rises, retail inflation is 6.17%, and Nifty is below its 20-day and 5-day averages, with 78% of Nifty stocks above their 50-day on 16 Dec, down from 80%.",
+      "The gap is small: Claude goes back fully in if Nifty closes above its 20-day average, about 25,793 on Monday, only 0.25% above today's close; minutes of the RBI's 2 to 4 Dec meeting are due today and NSE is shut on 25 Dec."
+    ],
+    "go_to_cash_if": "In cash since 17 Dec; stays out while Nifty is below its 20-day average",
+    "go_fully_in_if": "Nifty closes back above its 20-day average (about 25,793 on Monday)",
+    "model": "Claude Opus 5.5 (in chat)",
+    "searches": 1,
+    "made_at": "2026-12-18T18:45+05:30"
+  },
+  {
+    "date": "2026-12-21",
+    "position": 0.0,
+    "summary": "Staying in cash: Nifty fell 0.65% to 25,563 as crude near $90, Middle East tensions, higher US yields and PSU bank selling weighed, its fourth close below its 20-day average (25,782); Claude goes back in when Nifty closes above that average, about 25,804 on Tuesday.",
+    "reasons": [
+      "Nifty fell 166 points (0.65%) to 25,562.55 and the Sensex 376.58 to 83,277.82 as rising crude oil, Middle East tensions, higher US Treasury yields and heavy selling in PSU banks weighed; Nifty Bank fell 1.57%, Pharma 1.47% and the Midcap 100 1.29%, while IT edged up 0.15%.",
+      "Nifty closed 0.85% below its 20-day average (25,782) and below its 5-day (25,704), its fourth straight close under the 20-day, so the condition for going back in, a close above that average, is not met; Claude stays in cash.",
+      "For going back: FIIs bought Rs 4,126 crore on 18 Dec, a fifth straight buying day and Rs 10,393 crore over five sessions, the 50-day (24,618) and 200-day (24,011) averages still rise, and RSI(2) at 16 is near oversold.",
+      "Against: breadth is weakening, with 74% of Nifty stocks above their 50-day on 18 Dec against 82% a month ago, Nifty is down 0.9% in a month, and rates keep rising, with the ECB's rise to 2.75% after the Fed's and RBI's, while crude is near $90.",
+      "Claude goes back fully in when Nifty closes above its 20-day average, about 25,804 on Tuesday, 0.9% above today's close; Nifty's weekly contracts expire on Tuesday and NSE is shut on Friday 25 Dec, a four-session week."
+    ],
+    "go_to_cash_if": "In cash since 17 Dec; stays out while Nifty is below its 20-day average",
+    "go_fully_in_if": "Nifty closes back above its 20-day average (about 25,804 on Tuesday)",
+    "model": "Claude Opus 5.5 (in chat)",
+    "searches": 1,
+    "made_at": "2026-12-21T20:19+05:30"
   }
 ]
