@@ -98,3 +98,12 @@ id,call_id,posted_at,action,detail,price,trigger,verdict,note,added_by
 78432,78417,2026-12-16T18:24:01Z,exit,,,,,"""Closing!"" with an image at 18:24 UTC (11:54 pm IST), at the MCX close on crude expiry; read as the end of his crude options position.",claude
 78436,78373,2026-12-17T03:54:24Z,claim,tp,,,,"""Niffy's trade hits the target!!"" (reply to 78397), the morning after he carried it as BTST. Not checked: the call is not scored yet (held by 78372, needs levels); the call is intraday, so the overnight move is outside its window.",claude
 78437,78373,2026-12-17T03:55:46Z,claim,,,,,"""Booked more than 100% returns in this trade!!"" (options). Not checked: the call is not scored yet.",claude
+78445,78303,2026-12-17T17:36:59Z,exit,,,,,"""Covering GOLD position in profit, temporarily. At 3696$"" (reply to 78444): closes his gold shorts; spot 3696$ (COMEX futures about 3722 then).",claude
+78445,78307,2026-12-17T17:36:59Z,exit,,,,,"""Covering GOLD position in profit, temporarily. At 3696$"" (reply to 78444): closes his gold shorts, including this 3730 add-on; spot 3696$ (COMEX futures about 3722 then).",claude
+78445,78303,2026-12-17T17:36:59Z,claim,,,,,"""Covering GOLD position in profit"". Not checked: the call is not scored yet.",claude
+78445,78307,2026-12-17T17:36:59Z,claim,,,,,"""Covering GOLD position in profit"". Not checked: the call is not scored yet.",claude
+78453,78450,2026-12-18T09:24:18Z,target,,78.57,,,"""Expected area of interest is 3% fall from entry."" (reply to his stop chart 78452): 3% below his 81$ entry is 78.57 (computed); below the price for a short, so a target.",claude
+78460,78450,2026-12-18T13:43:07Z,claim,,,,,"""Loosing 18 points in option.."" Open-loss claim. Not checked: the call is not scored yet.",claude
+78461,78450,2026-12-18T13:52:05Z,exit,,,,,"""Exited crude at planned sl."" with an image. Ends the call.",claude
+78461,78450,2026-12-18T13:52:05Z,claim,sl,,,,"""Exited crude at planned sl."" Not checked: the call is not scored yet (held by 78451 and 78452, needs levels).",claude
+78462,78449,2026-12-18T14:09:00Z,claim,,,,,"""Holding profits in gold, will increase quantities if it falls more.."" Open-profit claim. Not checked: the call is not scored yet.",claude
