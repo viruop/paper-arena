@@ -88,3 +88,6 @@ agent-claude:2026-12-17:sell-NIFTYBEES,agent-claude,2026-12-17T09:59:00Z,NIFTYBE
 agent-claude-challenged:2026-12-17:sell-NIFTYBEES,agent-claude-challenged,2026-12-17T09:59:00Z,NIFTYBEES,sell,close,CNC,292.62,,,8,2340.96,,15.42,,,approved,,,5090.88,,,,5075.46,2026-11-13,2026-12-18T20:29:40Z
 akash:19940,akash,2026-12-20T06:53:59Z,BTCUSD,sell,open,,,,,0,,,,,,refused,market,BTCUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-21T16:33:46Z
 akash:19961,akash,2026-12-21T10:51:11Z,XAUUSD,buy,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-21T16:33:46Z
+berlin-other:78449,berlin-other,2026-12-18T09:14:10Z,GOLD,sell,open,,,,,0,,,,,,refused,market,"his gold levels are on a US exchange's price; the Indian route is MCX, and they aren't mapped onto an MCX contract yet (REAL_MONEY.md 2.1)",,,,,,2026-11-13,2026-12-21T17:32:40Z
+berlin-other:78450,berlin-other,2026-12-18T09:15:32Z,CRUDE,sell,open,OPT,,,,0,,,,,,refused,market,options aren't in the engine yet: there are no intraday option prices to size or check an order,,,,,,2026-11-13,2026-12-21T17:32:40Z
+akash:19909,akash,2026-12-18T09:56:19Z,XAUUSD,buy,open,,,,,0,,,,,,refused,market,XAUUSD is an offshore CFD: not allowed from India,,,,,,2026-11-13,2026-12-21T17:32:40Z
