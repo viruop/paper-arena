@@ -1,7 +1,6 @@
 {
- "checked_at": "2026-12-21T22:39:59Z",
+ "checked_at": "2026-12-21T23:33:10Z",
  "hour": "2026-12-18T12:00Z",
- "ok": true,
- "minutes": 60,
- "last_bid": 3655.825
+ "ok": false,
+ "error": "Dukascopy XAUUSD 2026-12-18 12h: <urlopen error timed out>"
 }
