@@ -177,3 +177,21 @@ date,agent,trade,nifty_close
 2026-12-18,Intraday short straddle,"Sold the 25,700 straddle at 261.4, bought back at 218.2: +Rs 439",25728.55
 2026-12-21,Intraday futures,"Sold at the open 25,730, closed at 25,563: +Rs 1,813",25562.55
 2026-12-21,Intraday short straddle,"Sold the 25,750 straddle at 216.3, stopped out at 281.2: -Rs 813",25562.55
+2026-12-22,Intraday futures,"Sold at the open 25,571, closed at 25,465: +Rs 1,061",25465.20
+2026-12-22,Intraday short straddle,"Sold the 25,550 straddle at 145.2, stopped out at 188.8: -Rs 557",25465.20
+2026-12-22,Weekly ITM option buying,"Expired with Nifty at 25,465: -Rs 2,641 on the week",25465.20
+2026-12-22,Weekly ITM option buying,"Bought 25,950 PE at 473.9 (expiry 29 Dec)",25465.20
+2026-12-22,Weekly OTM option buying,"Expired with Nifty at 25,465: -Rs 2,654 on the week",25465.20
+2026-12-22,Weekly OTM option buying,"Bought 24,950 PE at 18.9 (expiry 29 Dec)",25465.20
+2026-12-22,Weekly iron condor,"Expired with Nifty at 25,465: +Rs 678 on the week",25465.20
+2026-12-22,Weekly iron condor,"Sold 26,000 CE at 17.1, sold 24,950 PE at 18.9, bought 26,500 CE at 3.6, bought 24,400 PE at 3.9 (expiry 29 Dec)",25465.20
+2026-12-22,Weekly iron condor (whole lots),"Expired with Nifty at 25,465: +Rs 3,785 on the week",25465.20
+2026-12-22,Weekly iron condor (whole lots),"Sold 26,000 CE at 17.1, sold 24,950 PE at 18.9, bought 26,500 CE at 3.6, bought 24,400 PE at 3.9 (1 lot, expiry 29 Dec)",25465.20
+2026-12-22,Weekly option buying,"Expired with Nifty at 25,465: -Rs 3,438 on the week",25465.20
+2026-12-22,Weekly option buying,"Bought 25,450 PE at 129.8 (expiry 29 Dec)",25465.20
+2026-12-22,Weekly option buying (whole lots),"Expired with Nifty at 25,465: -Rs 15,257 on the week",25465.20
+2026-12-22,Weekly option buying (whole lots),"Bought 25,450 PE at 129.8 (1 lot, expiry 29 Dec)",25465.20
+2026-12-22,Weekly short strangle,"Expired with Nifty at 25,465: +Rs 803 on the week",25465.20
+2026-12-22,Weekly short strangle,"Sold 26,000 CE at 17.1, sold 24,950 PE at 18.9 (expiry 29 Dec)",25465.20
+2026-12-22,Weekly short strangle (whole lots),"Expired with Nifty at 25,465: +Rs 4,566 on the week",25465.20
+2026-12-22,Weekly short strangle (whole lots),"Sold 26,000 CE at 17.1, sold 24,950 PE at 18.9 (1 lot, expiry 29 Dec)",25465.20
