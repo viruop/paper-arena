@@ -195,3 +195,4 @@ date,agent,trade,nifty_close
 2026-12-22,Weekly short strangle,"Sold 26,000 CE at 17.1, sold 24,950 PE at 18.9 (expiry 29 Dec)",25465.20
 2026-12-22,Weekly short strangle (whole lots),"Expired with Nifty at 25,465: +Rs 4,566 on the week",25465.20
 2026-12-22,Weekly short strangle (whole lots),"Sold 26,000 CE at 17.1, sold 24,950 PE at 18.9 (1 lot, expiry 29 Dec)",25465.20
+2026-12-23,RSI(2) dip-buy,Bought NIFTY 50,25526.00

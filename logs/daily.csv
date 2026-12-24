@@ -968,3 +968,17 @@ date,agent,holding,value,since_start,trade,nifty_close
 2026-12-22,Weekly option buying (whole lots),"1 lot: Long 25,450 PE, expiry 29 Dec",92974.61,-0.070254,"Expired with Nifty at 25,465: -Rs 15,257 on the week; Bought 25,450 PE at 129.8 (1 lot, expiry 29 Dec)",25465.20
 2026-12-22,Weekly short strangle,"Short 26,000 CE + Short 24,950 PE, expiry 29 Dec",98778.23,-0.012218,"Expired with Nifty at 25,465: +Rs 803 on the week; Sold 26,000 CE at 17.1, sold 24,950 PE at 18.9 (expiry 29 Dec)",25465.20
 2026-12-22,Weekly short strangle (whole lots),"1 lot: Short 26,000 CE + Short 24,950 PE, expiry 29 Dec",106003.20,0.060032,"Expired with Nifty at 25,465: +Rs 4,566 on the week; Sold 26,000 CE at 17.1, sold 24,950 PE at 18.9 (1 lot, expiry 29 Dec)",25465.20
+2026-12-23,200-day trend,NIFTY 50,102115.77,0.021158,,25526.00
+2026-12-23,3-day rule + US filter (control),NIFTYBEES,111805.57,0.118056,,25526.00
+2026-12-23,Buy & hold,NIFTY 50,112834.72,0.128347,,25526.00
+2026-12-23,Cash only,Cash,100983.72,0.009837,,25526.00
+2026-12-23,Claude,Cash,110237.51,0.102375,,25526.00
+2026-12-23,"Claude, challenged",Cash,101963.80,0.019638,,25526.00
+2026-12-23,Gold breakdown short (control),Cash,117563.22,0.175632,,25526.00
+2026-12-23,Gold breakout,Cash,100889.62,0.008896,,25526.00
+2026-12-23,Gold/silver reversion,SILVERBEES,74761.66,-0.252383,,25526.00
+2026-12-23,Gold/silver trend,GOLDBEES,86748.77,-0.132512,,25526.00
+2026-12-23,Golden cross,NIFTY 50,98951.54,-0.010485,,25526.00
+2026-12-23,Momentum rotation,NIFTY PHARMA,124832.15,0.248322,,25526.00
+2026-12-23,Nifty-gold switch,NIFTYBEES,111805.57,0.118056,,25526.00
+2026-12-23,RSI(2) dip-buy,NIFTY 50,100983.72,0.009837,Bought NIFTY 50,25526.00
