@@ -1,6 +1,7 @@
 {
- "checked_at": "2026-12-25T20:36:29Z",
+ "checked_at": "2026-12-25T21:45:48Z",
  "hour": "2026-12-24T12:00Z",
- "ok": false,
- "error": "Dukascopy XAUUSD 2026-12-24 13h: <urlopen error [Errno 104] Connection reset by peer>"
+ "ok": true,
+ "minutes": 60,
+ "last_bid": 3638.455
 }
