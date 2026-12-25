@@ -982,3 +982,30 @@ date,agent,holding,value,since_start,trade,nifty_close
 2026-12-23,Momentum rotation,NIFTY PHARMA,124832.15,0.248322,,25526.00
 2026-12-23,Nifty-gold switch,NIFTYBEES,111805.57,0.118056,,25526.00
 2026-12-23,RSI(2) dip-buy,NIFTY 50,100983.72,0.009837,Bought NIFTY 50,25526.00
+2026-12-24,200-day trend,NIFTY 50,101133.26,0.011333,,25280.40
+2026-12-24,3-day rule + US filter (control),NIFTYBEES,111093.26,0.110933,,25280.40
+2026-12-24,Buy & hold,NIFTY 50,111749.07,0.117491,,25280.40
+2026-12-24,Cash only,Cash,101007.26,0.010073,,25280.40
+2026-12-24,Claude,Cash,110263.21,0.102632,,25280.40
+2026-12-24,"Claude, challenged",Cash,101987.57,0.019876,,25280.40
+2026-12-24,Futures trend (long/short),Long futures (3x),81602.68,-0.183973,,25280.40
+2026-12-24,Futures trend (whole lots),Long 1 lot of futures,99505.20,-0.004948,,25280.40
+2026-12-24,Gold breakdown short (control),Cash,117590.63,0.175906,,25280.40
+2026-12-24,Gold breakout,Cash,100913.14,0.009131,,25280.40
+2026-12-24,Gold/silver reversion,SILVERBEES,76781.21,-0.232188,,25280.40
+2026-12-24,Gold/silver trend,GOLDBEES,87730.09,-0.122699,,25280.40
+2026-12-24,Golden cross,NIFTY 50,97999.47,-0.020005,,25280.40
+2026-12-24,Intraday futures,Nothing overnight,107107.34,0.071073,"Sold at the open 25,490, closed at 25,280: +Rs 2,370",25280.40
+2026-12-24,Intraday short straddle,Nothing overnight,94694.14,-0.053059,"Sold the 25,500 straddle at 264.8, bought back at 278.2: -Rs 192",25280.40
+2026-12-24,Low-VIX long straddle,Cash,100905.86,0.009059,,25280.40
+2026-12-24,Momentum rotation,NIFTY PHARMA,124147.06,0.241471,,25280.40
+2026-12-24,Nifty-gold switch,NIFTYBEES,111093.26,0.110933,,25280.40
+2026-12-24,RSI(2) dip-buy,NIFTY 50,99911.12,-0.000889,,25280.40
+2026-12-24,Weekly ITM option buying,Cash,98296.80,-0.017032,"Expired with Nifty at 25,280: -Rs 2,936 on the week",25280.40
+2026-12-24,Weekly OTM option buying,Cash,87559.36,-0.124406,"Expired with Nifty at 25,280: -Rs 2,634 on the week",25280.40
+2026-12-24,Weekly iron condor,Cash,99418.20,-0.005818,"Expired with Nifty at 25,280: -Rs 101 on the week",25280.40
+2026-12-24,Weekly iron condor (whole lots),Cash,103976.56,0.039766,"Expired with Nifty at 25,280: -Rs 617 on the week",25280.40
+2026-12-24,Weekly option buying,Cash,114123.97,0.141240,"Expired with Nifty at 25,280: -Rs 3,412 on the week",25280.40
+2026-12-24,Weekly option buying (whole lots),Cash,93006.64,-0.069934,"Expired with Nifty at 25,280: -Rs 15,150 on the week",25280.40
+2026-12-24,Weekly short strangle,Cash,98021.67,-0.019783,"Expired with Nifty at 25,280: +Rs 36 on the week",25280.40
+2026-12-24,Weekly short strangle (whole lots),Cash,105134.66,0.051347,"Expired with Nifty at 25,280: +Rs 165 on the week",25280.40
