@@ -1897,3 +1897,14 @@ Now if someone from outside gets it, it’s his/her luck. If not, their badluck.
 Or 148000 straddle adjustment
 
 The adjustment will give more than 150% returns.."
+78871,2026-12-28T17:17:14Z,2026-12-28T17:31:30Z,no,78870,no,"Silver is trying for 149000 straddle adjustment, but i don’t think it will make it. 
+
+Keep eyes on 148000 pe for strangle adjustment. 
+
+Because if strangle adjustment takes place, then both 148000pe and 149000ce will adjust. And will expire at 0."
+78872,2026-12-28T17:17:45Z,2026-12-28T17:31:30Z,no,,yes,"Both can adjust, and later both will expiry at 0"
+78873,2026-12-28T17:17:54Z,2026-12-28T17:31:30Z,no,,no,This is due to the low volatility.
+78874,2026-12-28T17:18:24Z,2026-12-28T17:31:30Z,no,78872,no,Value will get equal soon.
+78875,2026-12-28T17:25:04Z,2026-12-28T17:31:30Z,no,,yes,Both adjusted.
+78876,2026-12-28T17:25:20Z,2026-12-28T17:31:30Z,no,,no,The reason there are no spikes is ‘VOLATILITY’
+78877,2026-12-28T17:25:41Z,2026-12-28T17:31:30Z,no,,no,The market is using time decay for adjustment.
