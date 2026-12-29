@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-29T00:13:51Z",
+ "checked_at": "2026-12-29T00:52:27Z",
  "hour": "2026-12-28T12:00Z",
  "ok": false,
- "error": "Dukascopy XAUUSD 2026-12-28 12h: <urlopen error [Errno 111] Connection refused>"
+ "error": "Dukascopy XAUUSD 2026-12-28 12h: HTTP Error 503: Service Unavailable"
 }
