@@ -1009,3 +1009,30 @@ date,agent,holding,value,since_start,trade,nifty_close
 2026-12-24,Weekly option buying (whole lots),Cash,93006.64,-0.069934,"Expired with Nifty at 25,280: -Rs 15,150 on the week",25280.40
 2026-12-24,Weekly short strangle,Cash,98021.67,-0.019783,"Expired with Nifty at 25,280: +Rs 36 on the week",25280.40
 2026-12-24,Weekly short strangle (whole lots),Cash,105134.66,0.051347,"Expired with Nifty at 25,280: +Rs 165 on the week",25280.40
+2026-12-28,200-day trend,NIFTY 50,101574.31,0.015743,,25390.65
+2026-12-28,3-day rule + US filter (control),NIFTYBEES,111251.12,0.112511,,25390.65
+2026-12-28,Buy & hold,NIFTY 50,112236.42,0.122364,,25390.65
+2026-12-28,Cash only,Cash,101030.81,0.010308,,25390.65
+2026-12-28,Claude,Cash,110288.91,0.102889,,25390.65
+2026-12-28,"Claude, challenged",Cash,102011.34,0.020113,,25390.65
+2026-12-28,Futures trend (long/short),Long futures (3x),82546.70,-0.174533,,25390.65
+2026-12-28,Futures trend (whole lots),Long 1 lot of futures,100819.89,0.008199,,25390.65
+2026-12-28,Gold breakdown short (control),Cash,117618.04,0.176180,,25390.65
+2026-12-28,Gold breakout,Cash,100936.66,0.009367,,25390.65
+2026-12-28,Gold/silver reversion,SILVERBEES,75785.04,-0.242150,,25390.65
+2026-12-28,Gold/silver trend,GOLDBEES,87132.77,-0.128672,,25390.65
+2026-12-28,Golden cross,NIFTY 50,98426.86,-0.015731,,25390.65
+2026-12-28,Intraday futures,Nothing overnight,104959.15,0.049592,"Sold at the open 25,281, closed at 25,391: -Rs 1,612",25390.65
+2026-12-28,Intraday short straddle,Nothing overnight,94690.45,-0.053096,"Sold the 25,300 straddle at 204.6, bought back at 154.8: +Rs 523",25390.65
+2026-12-28,Low-VIX long straddle,Cash,100975.88,0.009759,,25390.65
+2026-12-28,Momentum rotation,NIFTY PHARMA,124359.65,0.243596,,25390.65
+2026-12-28,Nifty-gold switch,NIFTYBEES,111251.12,0.112511,,25390.65
+2026-12-28,RSI(2) dip-buy,NIFTY 50,100346.84,0.003468,,25390.65
+2026-12-28,Weekly ITM option buying,"Long 25,950 PE, expiry 29 Dec",99375.89,-0.006241,,25390.65
+2026-12-28,Weekly OTM option buying,"Long 24,950 PE, expiry 29 Dec",85564.34,-0.144357,,25390.65
+2026-12-28,Weekly iron condor,"Short 26,000 CE + Short 24,950 PE + Long 26,500 CE + Long 24,400 PE, expiry 29 Dec",100559.64,0.005596,,25390.65
+2026-12-28,Weekly iron condor (whole lots),"1 lot: Short 26,000 CE + Short 24,950 PE + Long 26,500 CE + Long 24,400 PE, expiry 29 Dec",105251.00,0.052510,,25390.65
+2026-12-28,Weekly option buying,"Long 25,450 PE, expiry 29 Dec",113850.88,0.138509,,25390.65
+2026-12-28,Weekly option buying (whole lots),"1 lot: Long 25,450 PE, expiry 29 Dec",92897.62,-0.071024,,25390.65
+2026-12-28,Weekly short strangle,"Short 26,000 CE + Short 24,950 PE, expiry 29 Dec",99219.73,-0.007803,,25390.65
+2026-12-28,Weekly short strangle (whole lots),"1 lot: Short 26,000 CE + Short 24,950 PE, expiry 29 Dec",106492.27,0.064923,,25390.65

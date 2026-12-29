@@ -206,3 +206,5 @@ date,agent,trade,nifty_close
 2026-12-24,Weekly option buying (whole lots),"Expired with Nifty at 25,280: -Rs 15,150 on the week",25280.40
 2026-12-24,Weekly short strangle,"Expired with Nifty at 25,280: +Rs 36 on the week",25280.40
 2026-12-24,Weekly short strangle (whole lots),"Expired with Nifty at 25,280: +Rs 165 on the week",25280.40
+2026-12-28,Intraday futures,"Sold at the open 25,281, closed at 25,391: -Rs 1,612",25390.65
+2026-12-28,Intraday short straddle,"Sold the 25,300 straddle at 204.6, bought back at 154.8: +Rs 523",25390.65
