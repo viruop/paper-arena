@@ -1908,3 +1908,5 @@ Because if strangle adjustment takes place, then both 148000pe and 149000ce will
 78875,2026-12-28T17:25:04Z,2026-12-28T17:31:30Z,no,,yes,Both adjusted.
 78876,2026-12-28T17:25:20Z,2026-12-28T17:31:30Z,no,,no,The reason there are no spikes is ‘VOLATILITY’
 78877,2026-12-28T17:25:41Z,2026-12-28T17:31:30Z,no,,no,The market is using time decay for adjustment.
+78878,2026-12-29T08:53:03Z,2026-12-29T09:01:44Z,no,,yes,"Thin Premiums, Not trading aggressively. 
+Just trading value adjustment opportunities, not even looking at charts."
