@@ -1,7 +1,6 @@
 {
- "checked_at": "2026-12-25T21:45:48Z",
- "hour": "2026-12-24T12:00Z",
- "ok": true,
- "minutes": 60,
- "last_bid": 3638.455
+ "checked_at": "2026-12-29T00:13:51Z",
+ "hour": "2026-12-28T12:00Z",
+ "ok": false,
+ "error": "Dukascopy XAUUSD 2026-12-28 12h: <urlopen error [Errno 111] Connection refused>"
 }
