@@ -1036,3 +1036,30 @@ date,agent,holding,value,since_start,trade,nifty_close
 2026-12-28,Weekly option buying (whole lots),"1 lot: Long 25,450 PE, expiry 29 Dec",92897.62,-0.071024,,25390.65
 2026-12-28,Weekly short strangle,"Short 26,000 CE + Short 24,950 PE, expiry 29 Dec",99219.73,-0.007803,,25390.65
 2026-12-28,Weekly short strangle (whole lots),"1 lot: Short 26,000 CE + Short 24,950 PE, expiry 29 Dec",106492.27,0.064923,,25390.65
+2026-12-29,200-day trend,NIFTY 50,101111.05,0.011111,,25274.85
+2026-12-29,3-day rule + US filter (control),NIFTYBEES,110635.07,0.106351,,25274.85
+2026-12-29,Buy & hold,NIFTY 50,111724.54,0.117245,,25274.85
+2026-12-29,Cash only,Cash,101054.36,0.010544,,25274.85
+2026-12-29,Claude,Cash,110314.62,0.103146,,25274.85
+2026-12-29,"Claude, challenged",Cash,102035.12,0.020351,,25274.85
+2026-12-29,Futures trend (long/short),Long futures (3x),81285.17,-0.187148,,25274.85
+2026-12-29,Futures trend (whole lots),Long 1 lot of futures,99045.60,-0.009544,,25274.85
+2026-12-29,Gold breakdown short (control),Cash,117645.45,0.176455,,25274.85
+2026-12-29,Gold breakout,Cash,100960.19,0.009602,,25274.85
+2026-12-29,Gold/silver reversion,SILVERBEES,77303.79,-0.226962,,25274.85
+2026-12-29,Gold/silver trend,GOLDBEES,87482.63,-0.125174,,25274.85
+2026-12-29,Golden cross,NIFTY 50,97977.96,-0.020220,,25274.85
+2026-12-29,Intraday futures,Nothing overnight,106331.67,0.063317,"Sold at the open 25,401, closed at 25,275: +Rs 1,348",25274.85
+2026-12-29,Intraday short straddle,Nothing overnight,94270.79,-0.057292,"Sold the 25,400 straddle at 114.7, stopped out at 149.1: -Rs 442",25274.85
+2026-12-29,Low-VIX long straddle,Cash,100999.23,0.009992,,25274.85
+2026-12-29,Momentum rotation,NIFTY PHARMA,125029.95,0.250299,,25274.85
+2026-12-29,Nifty-gold switch,NIFTYBEES,110635.07,0.106351,,25274.85
+2026-12-29,RSI(2) dip-buy,NIFTY 50,99889.18,-0.001108,,25274.85
+2026-12-29,Weekly ITM option buying,"Long 25,800 PE, expiry 5 Jan",99928.14,-0.000719,"Expired with Nifty at 25,275: +Rs 1,327 on the week; Bought 25,800 PE at 537.5 (expiry 5 Jan)",25274.85
+2026-12-29,Weekly OTM option buying,"Long 24,750 PE, expiry 5 Jan",84896.68,-0.151033,"Expired with Nifty at 25,275: -Rs 2,608 on the week; Bought 24,750 PE at 20.1 (expiry 5 Jan)",25274.85
+2026-12-29,Weekly iron condor,"Short 25,800 CE + Short 24,750 PE + Long 26,300 CE + Long 24,250 PE, expiry 5 Jan",100609.33,0.006093,"Expired with Nifty at 25,275: +Rs 410 on the week; Sold 25,800 CE at 17.9, sold 24,750 PE at 20.1, bought 26,300 CE at 3.1, bought 24,250 PE at 3.5 (expiry 5 Jan)",25274.85
+2026-12-29,Weekly iron condor (whole lots),"1 lot: Short 25,800 CE + Short 24,750 PE + Long 26,300 CE + Long 24,250 PE, expiry 5 Jan",105304.70,0.053047,"Expired with Nifty at 25,275: +Rs 2,230 on the week; Sold 25,800 CE at 17.9, sold 24,750 PE at 20.1, bought 26,300 CE at 3.1, bought 24,250 PE at 3.5 (1 lot, expiry 5 Jan)",25274.85
+2026-12-29,Weekly option buying,"Long 25,250 PE, expiry 5 Jan",115375.34,0.153753,"Expired with Nifty at 25,275: +Rs 1,272 on the week; Bought 25,250 PE at 142.9 (expiry 5 Jan)",25274.85
+2026-12-29,Weekly option buying (whole lots),"1 lot: Long 25,250 PE, expiry 5 Jan",93656.27,-0.063437,"Expired with Nifty at 25,275: +Rs 3,304 on the week; Bought 25,250 PE at 142.9 (1 lot, expiry 5 Jan)",25274.85
+2026-12-29,Weekly short strangle,"Short 25,800 CE + Short 24,750 PE, expiry 5 Jan",99301.78,-0.006982,"Expired with Nifty at 25,275: +Rs 501 on the week; Sold 25,800 CE at 17.9, sold 24,750 PE at 20.1 (expiry 5 Jan)",25274.85
+2026-12-29,Weekly short strangle (whole lots),"1 lot: Short 25,800 CE + Short 24,750 PE, expiry 5 Jan",106583.04,0.065830,"Expired with Nifty at 25,275: +Rs 2,777 on the week; Sold 25,800 CE at 17.9, sold 24,750 PE at 20.1 (1 lot, expiry 5 Jan)",25274.85
