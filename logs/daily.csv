@@ -1063,3 +1063,30 @@ date,agent,holding,value,since_start,trade,nifty_close
 2026-12-29,Weekly option buying (whole lots),"1 lot: Long 25,250 PE, expiry 5 Jan",93656.27,-0.063437,"Expired with Nifty at 25,275: +Rs 3,304 on the week; Bought 25,250 PE at 142.9 (1 lot, expiry 5 Jan)",25274.85
 2026-12-29,Weekly short strangle,"Short 25,800 CE + Short 24,750 PE, expiry 5 Jan",99301.78,-0.006982,"Expired with Nifty at 25,275: +Rs 501 on the week; Sold 25,800 CE at 17.9, sold 24,750 PE at 20.1 (expiry 5 Jan)",25274.85
 2026-12-29,Weekly short strangle (whole lots),"1 lot: Short 25,800 CE + Short 24,750 PE, expiry 5 Jan",106583.04,0.065830,"Expired with Nifty at 25,275: +Rs 2,777 on the week; Sold 25,800 CE at 17.9, sold 24,750 PE at 20.1 (1 lot, expiry 5 Jan)",25274.85
+2026-12-30,200-day trend,NIFTY 50,100326.16,0.003262,,25078.65
+2026-12-30,3-day rule + US filter (control),NIFTYBEES,110115.28,0.101153,,25078.65
+2026-12-30,Buy & hold,NIFTY 50,110857.26,0.108573,,25078.65
+2026-12-30,Cash only,Cash,101077.92,0.010779,,25078.65
+2026-12-30,Claude,Cash,110340.33,0.103403,,25078.65
+2026-12-30,"Claude, challenged",Cash,102058.91,0.020589,,25078.65
+2026-12-30,Futures trend (long/short),Long futures (3x),79442.33,-0.205577,,25078.65
+2026-12-30,Futures trend (whole lots),Long 1 lot of futures,96455.33,-0.035447,,25078.65
+2026-12-30,Gold breakdown short (control),Cash,117672.88,0.176729,,25078.65
+2026-12-30,Gold breakout,Cash,100983.72,0.009837,,25078.65
+2026-12-30,Gold/silver reversion,SILVERBEES,74897.75,-0.251023,,25078.65
+2026-12-30,Gold/silver trend,GOLDBEES,86228.25,-0.137718,,25078.65
+2026-12-30,Golden cross,NIFTY 50,97217.39,-0.027826,,25078.65
+2026-12-30,Intraday futures,Nothing overnight,104393.80,0.043938,"Sold at the open 25,322, stopped out at 25,449: -Rs 1,962",25078.65
+2026-12-30,Intraday short straddle,Nothing overnight,94157.61,-0.058424,"Sold the 25,300 straddle at 323.4, bought back at 331.4: -Rs 135",25078.65
+2026-12-30,Low-VIX long straddle,Cash,101022.59,0.010226,,25078.65
+2026-12-30,Momentum rotation,NIFTY PHARMA,124721.12,0.247211,,25078.65
+2026-12-30,Nifty-gold switch,NIFTYBEES,110115.28,0.101153,,25078.65
+2026-12-30,RSI(2) dip-buy,NIFTY 50,99113.78,-0.008862,,25078.65
+2026-12-30,Weekly ITM option buying,"Long 25,800 PE, expiry 5 Jan",100673.69,0.006737,,25078.65
+2026-12-30,Weekly OTM option buying,"Long 24,750 PE, expiry 5 Jan",86364.77,-0.136352,,25078.65
+2026-12-30,Weekly iron condor,"Short 25,800 CE + Short 24,750 PE + Long 26,300 CE + Long 24,250 PE, expiry 5 Jan",100576.54,0.005765,,25078.65
+2026-12-30,Weekly iron condor (whole lots),"1 lot: Short 25,800 CE + Short 24,750 PE + Long 26,300 CE + Long 24,250 PE, expiry 5 Jan",105268.05,0.052680,,25078.65
+2026-12-30,Weekly option buying,"Long 25,250 PE, expiry 5 Jan",117031.06,0.170311,,25078.65
+2026-12-30,Weekly option buying (whole lots),"1 lot: Long 25,250 PE, expiry 5 Jan",94552.40,-0.054476,,25078.65
+2026-12-30,Weekly short strangle,"Short 25,800 CE + Short 24,750 PE, expiry 5 Jan",99259.42,-0.007406,,25078.65
+2026-12-30,Weekly short strangle (whole lots),"1 lot: Short 25,800 CE + Short 24,750 PE, expiry 5 Jan",106535.66,0.065357,,25078.65
